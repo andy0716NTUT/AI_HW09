@@ -1,0 +1,16 @@
+node_modules/
+test-results/
+playwright-report/
+.qa/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+*.tar
+*.tgz
+.DS_Store
+Thumbs.db

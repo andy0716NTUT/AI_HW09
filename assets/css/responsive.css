@@ -29,7 +29,7 @@
   .home-greeting > p:last-child { margin-top: 7px; }
   .hero { display: block; }
   .hero-copy { padding: 27px 24px 20px; }
-  .hero h1 { font-size: 2.2rem; }
+  .hero h1 { font-size: clamp(1.65rem, 7.6vw, 2rem); }
   .hero-art { display: block; height: 155px; min-height: 0; object-position: 50% 60%; }
   .hero-caption { bottom: 10px; font-size: .7rem; }
   .stats-strip { grid-template-columns: repeat(2, 1fr); padding: 0; margin: 20px 0 26px; }

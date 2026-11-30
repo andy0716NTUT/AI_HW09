@@ -80,3 +80,9 @@ E2E 使用 `/AI_HW09/` 子路徑及 Chrome。新增流程包含 N4 及分類篩�
 ## 限制與部署
 
 自訂 N4 為編輯推估、非官方分級，沒有母語者審訂、逐詞外部辭典核對或 TTS 音質聆聽。外部來源實際查閱範圍見 CONTENT_REVIEW。本機通過不能代表正式環境；本 Agent 尚未推送或部署，GitHub Pages 與正式 smoke test 狀態為 BLOCKED，交主 Agent 接續驗證。
+
+## 主Agent最終覆核
+
+Baseline：`79dfc8e1981b922964e5c5d08c3e1b5094cc6432`。Extension commit：`5261ee4b9cf0d8564d2e3ca45e7e98d3c98c1e22`。已實際用Git比較兩者，assets/與schemas/零變更；完整檔案範圍見[evidence/extension-diff.json](evidence/extension-diff.json)。獨立Agent最終23 unit、20 E2E通過；之後的手機鍵盤/到期複習補強屬另一筆一般品質修正，不是教材整合所需改動。
+
+2026-11-30 21:35 UTC+8：主Agent已完成GitHub Pages與正式smoke，因此前述交接時的部署BLOCKED已解除。最終23 unit與26 E2E通過，正式證據見[evidence/production-smoke.json](evidence/production-smoke.json)。這次實驗初始只傳指定Prompt；發現規範缺漏後另有驗收回饋與補充閱讀，不能宣稱完全無回饋一次成功，亦不代表所有Agent皆能一次完成。

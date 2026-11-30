@@ -1,0 +1,23 @@
+{
+  "baselineCommit": "79dfc8e1981b922964e5c5d08c3e1b5094cc6432",
+  "extensionCommit": "5261ee4b9cf0d8564d2e3ca45e7e98d3c98c1e22",
+  "changedFiles": [
+    "CHANGELOG.md",
+    "data/conversation/interview-internship.json",
+    "data/grammar/interview-internship.json",
+    "data/manifest.json",
+    "data/vocabulary/interview-internship.json",
+    "docs/CONTENT_REVIEW.md",
+    "docs/DEVELOPMENT_LOG.md",
+    "docs/EXTENSION_TEST.md",
+    "docs/PROJECT_PLAN.md",
+    "docs/TEST_REPORT.md",
+    "tests/e2e/interview-internship.spec.js",
+    "tests/unit/learning.test.js"
+  ],
+  "coreChangedFiles": [],
+  "schemaChangedFiles": [],
+  "independentAgent": true,
+  "inheritedConversation": false,
+  "reviewFeedbackRequired": true
+}

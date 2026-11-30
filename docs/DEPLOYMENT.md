@@ -15,3 +15,7 @@ Repository Settings → Pages → Build and deployment → Source 必須是 GitH
 ## 本機啟動
 
 `npm run dev` 後開啟 `http://127.0.0.1:4173/AI_HW09/`。`serve.py` 支援實際子路徑。不要以file://開啟（ES Modules/fetch需要HTTP）。
+
+## 正式部署驗證結果
+
+2026-11-30 21:35 UTC+8：Pages已以Actions啟用，品質與部署成功。驗證所用workflow：https://github.com/andy0716NTUT/AI_HW09/actions/runs/46429084575。正式網站九頁、主要資源、5/5測驗、重整保存、390手機及公開repo/AGENTS皆PASS，見[evidence/production-smoke.json](evidence/production-smoke.json)。沒有需要人工授權或設定的阻礙。

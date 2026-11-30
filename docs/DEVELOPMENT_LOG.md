@@ -27,3 +27,10 @@
 - 沙箱內 `npm run test:e2e` 未成功啟動測試伺服器，已中止該次等待；經測試程序授權後使用已安裝 Chrome 執行，沒有更改系統設定。首輪 19 PASS／1 FAIL（42.3秒），新增 axe 測試在主題轉換中途量測到暫態色彩。只修改教材測試，等待 CSS transition 完成後再掃描；保留對比驗收條件，核心 CSS 不變。
 - 最終重新完整執行 `npm run test:e2e`：20／20 PASS（43.4秒）。包含原有15項回歸與新增5項教材驗證；`npm run build`：PASS，產出靜態 `dist/`。使用現有已安裝開發依賴，未重複安裝網站執行時套件。
 - 本次範圍限教材、教材測試及相關文件；主 Agent 同時處理的 AGENTS、README、架構／延伸指南與 CI 文件不納入本次教材提交。遠端推送與正式 Pages smoke test 交回主 Agent 執行，不能以本機測試代替。
+
+## 2026-11-30 21:35 UTC+8 — 正式驗收與交付
+- 獨立教材commit後，另行完成手機鍵盤焦點與到期卡片入口修正；並非為新增教材修改renderer。
+- 最終23 unit、26 E2E、143 links、Schema、build通過。語音控制僅測介面與錯誤處理，未聆聽。
+- 修復CI pip cache路徑，使用Ubuntu24.04；品質與Pages部署成功，正式URL九頁與5/5測驗smoke通過。
+- 核心發佈commit `2551e29f67c95d8f01a275697edac5afcc587282`，正式驗證workflow https://github.com/andy0716NTUT/AI_HW09/actions/runs/46429084575。文件隨後獨立提交，版本v1.0.0。
+- 已準備完整作業稿及AGENTS原文，個人學號待使用者填寫；無未解決的部署權限阻礙。

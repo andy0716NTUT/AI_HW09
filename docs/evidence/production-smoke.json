@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-11-30T13:35:23.152Z",
+  "baseUrl": "https://andy0716ntut.github.io/AI_HW09/",
+  "status": "PASS",
+  "homepageStatus": 200,
+  "pages": [
+    "https://andy0716ntut.github.io/AI_HW09/",
+    "https://andy0716ntut.github.io/AI_HW09/pages/kana.html",
+    "https://andy0716ntut.github.io/AI_HW09/pages/vocabulary.html",
+    "https://andy0716ntut.github.io/AI_HW09/pages/grammar.html",
+    "https://andy0716ntut.github.io/AI_HW09/pages/conversation.html",
+    "https://andy0716ntut.github.io/AI_HW09/pages/flashcards.html",
+    "https://andy0716ntut.github.io/AI_HW09/pages/quiz.html",
+    "https://andy0716ntut.github.io/AI_HW09/pages/review.html",
+    "https://andy0716ntut.github.io/AI_HW09/pages/progress.html"
+  ],
+  "datasets": 18,
+  "vocabulary": 176,
+  "quiz": {
+    "correct": 5,
+    "total": 5,
+    "persistedAfterReload": true
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "navigation": "PASS",
+    "kanaCount": 46,
+    "horizontalOverflow": false
+  },
+  "publicResources": [
+    {
+      "url": "https://github.com/andy0716NTUT/AI_HW09",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/andy0716NTUT/AI_HW09/blob/main/AGENTS.md",
+      "status": 200
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "limitations": [
+    "Automated smoke test in a disposable browser context",
+    "Speech audio quality was not listened to",
+    "This is not a complete WCAG certification"
+  ]
+}

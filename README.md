@@ -5,15 +5,15 @@
 ![桌面首頁預覽](docs/images/home-desktop.png)
 
 - [GitHub Repository](https://github.com/andy0716NTUT/AI_HW09)
-- [GitHub Pages 目標網址（部署驗證中）](https://andy0716ntut.github.io/AI_HW09/)
+- [GitHub Pages 正式網站](https://andy0716ntut.github.io/AI_HW09/)
 - [AGENTS.md 開發規範](AGENTS.md) · [階段進度](docs/PROJECT_PLAN.md) · [實際測試報告](docs/TEST_REPORT.md)
 
 ## 可以做什麼
 
 - 五十音：基本平假名46、片假名46；濁音/半濁音各25、拗音各33，表格切換、假名學習卡、易混淆字比較與讀音說明。
-- 單字：156筆基礎詞彙，依主題/程度篩選，搜尋繁中、日文、假名與羅馬拼音，例句、收藏、學習標記及分批顯示。
-- 文法：21個基礎單元，各含結構、兩個例句、常見錯誤與唯一解練習題。
-- 情境會話：六組日常、旅行與基礎職場對話，各至少六句，包含角色、目標、重點單字/句型、個別或整段播放。
+- 單字：176筆詞彙（156筆基礎＋20筆職場延伸），依主題/程度篩選，搜尋繁中、日文、假名與羅馬拼音，例句、收藏、學習標記及分批顯示。
+- 文法：26個單元（21個基礎＋5個職場延伸），各含結構、兩個例句、常見錯誤與唯一解練習題。
+- 情境會話：九組日常、旅行與職場對話（六組基礎＋三組延伸），各至少六句，包含角色、目標、重點單字/句型、個別或整段播放。
 - 單字卡：日中雙向、假名與羅馬拼音雙向、隨機、鍵盤/觸控、熟悉度與完成摘要、不熟悉卡片複習。
 - 測驗：五十音、日選中、中選日、假名選拼音、文法及混合六模式；5/10/20題、去重選項、實際計分與防重複提交。
 - 紀錄：已學習、收藏、測驗歷史、錯題與最近七日活動；0/1/3/7/14天簡化複習排程、JSON匯出入及兩次確認清除。
@@ -53,7 +53,7 @@ npm run dev
 
 先閱讀AGENTS，再依templates建立JSON，更新manifest，執行驗證。分類與教材由索引自動發現，不需改renderer、複製頁面或新增CSS。完整可複製範例與新功能頁流程見 [EXTENSION_GUIDE](docs/EXTENSION_GUIDE.md)。
 
-本次另以不繼承對話的獨立Agent進行日本企業面試/實習教材延伸；實際結果、baseline與extension commit、diff證據見 [EXTENSION_TEST](docs/EXTENSION_TEST.md)。目前文件中的數量為延伸前基礎教材；驗收完成後更新最終統計。
+本次另以不繼承對話的獨立Agent進行日本企業面試/實習教材延伸；實際結果、baseline與extension commit、diff證據見 [EXTENSION_TEST](docs/EXTENSION_TEST.md)。實際新增20詞、5句型、3對話，原引擎不修改；最終23單元與26瀏覽器測試通過，正式Pages亦已驗證。
 
 ## 執行測試
 

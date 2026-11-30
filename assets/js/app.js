@@ -27,8 +27,12 @@ function setMenu(open) {
   document.body.classList.toggle('nav-open', open);
   menu.setAttribute('aria-expanded', String(open));
   menu.setAttribute('aria-label', open ? '關閉導覽' : '開啟導覽');
+  if (open) sidebar.querySelector('a')?.focus();
+  else menu.focus();
 }
-document.addEventListener('keydown', event => { if (event.key === 'Escape') setMenu(false); });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && document.body.classList.contains('nav-open')) setMenu(false);
+});
 const themeButton = button(icon(document.documentElement.dataset.theme === 'dark' ? 'sun' : 'moon'), () => {
   const dark = toggleTheme();
   themeButton.replaceChildren(icon(dark ? 'sun' : 'moon'));
@@ -41,7 +45,7 @@ document.getElementById('shell').replaceChildren(sidebar,
     el('div', { class: 'breadcrumb' }, menu, el('span', {}, '學習空間'), el('span', { class: 'breadcrumb-divider' }, '/'), el('span', {}, meta[1])),
     el('div', { class: 'topbar-right' }, el('span', { class: 'level-label' }, '初學者 · N5 起步'), themeButton)), main,
     el('footer', { class: 'footer' }, el('span', { lang: 'ja' }, '日本語。', el('span', { class: 'muted' }, ' 每天，和日語更靠近一點。')),
-      el('a', { href: 'https://github.com/andy0716NTUT/AI_HW09', target: '_blank', rel: 'noopener noreferrer' }, 'GitHub · 開放原始碼'))));
+      el('a', { href: 'https://github.com/andy0716NTUT/AI_HW09', target: '_blank', rel: 'noopener noreferrer' }, 'GitHub · 原始碼'))));
 if (current !== 'home') storage.setLastPage(current);
 if (storage.warning) notify(storage.warning);
 const renderers = {

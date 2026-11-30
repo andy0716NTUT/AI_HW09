@@ -48,6 +48,12 @@ export function icon(name) {
 
 export const pageUrl = (page, params = '') => new URL(page === 'home' ? 'index.html' : `pages/${page}.html${params}`, ROOT_URL).href;
 export const ja = (text, className = '') => el('span', { lang: 'ja', class: className }, text);
+export function optionLanguage(value, type) {
+  if (type === 'zh-ja') return 'ja';
+  if (type === 'ja-zh' || type === 'conversation') return 'zh-Hant';
+  if (/[\u3040-\u30ff]/u.test(value)) return 'ja';
+  return /[A-Za-zōūāīē]/u.test(value) ? 'en' : 'zh-Hant';
+}
 export const badge = text => el('span', { class: 'badge' }, text);
 export const button = (label, onClick, attrs = {}) => el('button', { type: 'button', class: 'button', onClick, ...attrs }, label);
 export const link = (label, page, attrs = {}) => el('a', { class: 'button', href: pageUrl(page), ...attrs }, label);

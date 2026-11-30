@@ -99,7 +99,7 @@ UTF-8、2 空格縮排、ES Modules、const 優先、顯式錯誤處理。函式
 ### 新增情境會話
 只修改 `data/conversation/n5-travel-extra.json`、manifest、必要資料測試與文件；至少六句、有效角色、引用既有單字/文法 ID、明確情境、練習題。全部檢查通過；閱讀/顯示切換/播放降級/mixed quiz 可用才完成。
 ### 無上下文延伸實驗
-閱讀本規範後，新增「日本企業面試與實習交流」20 個全新單字、5 個句型、3 組各六句會話。放在 `data/<type>/interview-internship.json`，新增三筆 manifest，category=interview-internship；依實際難度標 N4 並解釋超出 N5 的敬語。單字與文法各 dataset 的 level 一致。引用須有效。不要修改核心程式。記錄真實指令、結果與檔案範圍。
+閱讀本規範後，新增「日本企業面試與實習交流」20 個全新單字、5 個句型、3 組各至少六句會話。必須涵蓋自我介紹、學校與科系、具體技術專長、實習動機、語言學習、職場禮貌、詢問工作內容、感謝與結束會談；不能只有資料確認而遺漏技術交流或會談收尾。放在 `data/<type>/interview-internship.json`，新增三筆 manifest，category=interview-internship；依實際難度標 N4 並解釋超出 N5 的敬語。單字與文法各 dataset 的 level 一致。引用須有效。不要修改核心程式。記錄真實指令、結果與檔案範圍。
 
 ## 23. Documentation Maintenance
 每一階段更新 PROJECT_PLAN 的 PENDING/IN_PROGRESS/PASS/FAIL/BLOCKED/SKIPPED 與實際結果、問題、下一步；DEVELOPMENT_LOG 記錄日期及指令；TEST_REPORT 記錄版本、數量、執行環境與限制。變更結構/Schema/流程須同步本文件、ARCHITECTURE、EXTENSION_GUIDE。延伸實驗先保存 baseline commit，再記錄 extension diff。ASSIGNMENT_SUBMISSION 附完整本文件；學號保留 `[學號]`。個人提交資訊不可放入教材或首頁。

@@ -57,11 +57,11 @@
 .reading { font-size: var(--text-small); margin-bottom: 2px; }
 .meaning { font-weight: 500; margin-top: 14px; }
 .card-actions { display: flex; flex-wrap: wrap; gap: 4px 10px; border-top: 1px solid var(--border); padding-top: 12px; margin-top: 18px; }
-.card-actions .button { font-size: .8125rem; }
+.card-actions .button { font-size: .875rem; }
 .example-block { margin: 18px 0 12px; padding: 16px; background: var(--background); border-left: 2px solid var(--border); }
 .example-block p:last-of-type { margin-bottom: 5px; }
 .example-ja { font-size: 1.125rem; }
-.example-block .audio-button { font-size: .8125rem; }
+.example-block .audio-button { font-size: .875rem; }
 .note { font-size: var(--text-small); color: var(--muted); }
 .lesson-card h2 { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
 .lesson-card .formula { padding: 12px 18px; color: var(--primary); background: var(--primary-soft); font-weight: 500; border-radius: var(--radius-small); margin: 18px 0; }
@@ -96,7 +96,7 @@
 .quiz-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: var(--text-small); margin-bottom: 18px; }
 .quiz-prompt { font-size: 1.65rem; margin: 32px 0; line-height: 1.7; font-weight: 500; }
 .quiz-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.quiz-option { padding: 18px; justify-content: flex-start; background: var(--surface); border-color: var(--border); color: var(--text); text-align: left; font-size: 1rem; }
+.quiz-option { padding: 18px; justify-content: flex-start; background: var(--surface); border-color: var(--border); color: var(--text); text-align: left; font-size: 1rem; overflow-wrap: anywhere; }
 .quiz-option.correct { border: 2px solid var(--success); background: var(--primary-soft); opacity: 1; }
 .quiz-option.incorrect { border: 2px solid var(--error); background: var(--accent-soft); opacity: 1; }
 .quiz-option:disabled { opacity: 1; }
@@ -131,7 +131,7 @@ progress::-webkit-progress-value { background: var(--primary); }
 .data-tools .hero-actions { margin-top: 16px; }
 .confirmation { padding: 20px; margin-top: 20px; border: 1px solid var(--error); background: var(--accent-soft); }
 .confirmation h3 { margin-bottom: 8px; }
-.review-item { background: var(--surface); border: 1px solid var(--border); padding: 24px; }
+.review-item { background: var(--surface); border: 1px solid var(--border); padding: 24px; overflow-wrap: anywhere; }
 .review-item h2 { font-size: 1.2rem; }
 .review-meta { display: flex; gap: 14px; flex-wrap: wrap; font-size: var(--text-small); color: var(--muted); }
 .loading { padding: 60px 20px; text-align: center; color: var(--muted); }

@@ -5,6 +5,7 @@ export const STORAGE_KEY = 'nihongo-hub:v1';
 export const MAX_IMPORT_BYTES = 2 * 1024 * 1024;
 const MATERIAL_TYPES = ['kana', 'vocabulary', 'grammar', 'conversation'];
 const PAGE_IDS = ['home', ...MATERIAL_TYPES, 'flashcards', 'quiz', 'review', 'progress'];
+const QUIZ_TYPES = ['mixed', 'kana', 'ja-zh', 'zh-ja', 'kana-romaji', 'grammar'];
 const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const shortString = value => typeof value === 'string' && value.length > 0 && value.length <= 2000;
 const validDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}T/.test(value) && Number.isFinite(Date.parse(value));
@@ -45,7 +46,7 @@ export function validateState(state) {
     !['romaji', 'meaning', 'slow'].every(key => typeof state.preferences[key] === 'boolean') ||
     !(state.lastPage === null || PAGE_IDS.includes(state.lastPage))) return false;
   if (!Array.isArray(state.history) || state.history.length > 1000 || !state.history.every(record =>
-    hasKeys(record, ['id', 'date', 'type', 'correct', 'total']) && shortString(record.id) && shortString(record.type) && validDate(record.date) &&
+    hasKeys(record, ['id', 'date', 'type', 'correct', 'total']) && shortString(record.id) && QUIZ_TYPES.includes(record.type) && validDate(record.date) &&
     integer(record.correct) && integer(record.total) && record.total > 0 && record.correct <= record.total)) return false;
   if (!isObject(state.activity) || Object.keys(state.activity).length > 4000 || !Object.entries(state.activity).every(([day, n]) =>
     /^\d{4}-\d{2}-\d{2}$/.test(day) && integer(n))) return false;
@@ -131,7 +132,7 @@ export function createStorage(adapter, clock = () => Date.now(), onWarning = () 
       persist();
     },
     recordQuiz(session, type) {
-      if (!session.complete || session.saved || !session.answers.every(result => validQuestion(result.question))) return false;
+      if (!QUIZ_TYPES.includes(type) || !session.complete || session.saved || !session.answers.every(result => validQuestion(result.question))) return false;
       for (const result of session.answers) answer(result.question, result.correct);
       state.history.push({ id: `quiz-${clock()}-${state.history.length}`, date: new Date(clock()).toISOString(), type,
         correct: session.score, total: session.questions.length });

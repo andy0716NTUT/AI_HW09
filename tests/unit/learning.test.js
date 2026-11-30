@@ -165,6 +165,7 @@ test('imports reject excess size, unknown fields, invalid scores and prototype k
   assert.throws(() => parseImport(' '.repeat(2097153)), /2 MiB/);
   assert.throws(() => parseImport('not JSON'), /JSON/);
   for (const state of [{ ...emptyState(), unknown: true }, { ...emptyState(), schemaVersion: 2 },
+    { ...emptyState(), history: [{ id: 'bad-type', date: new Date(now).toISOString(), type: 'unknown', correct: 1, total: 1 }] },
     { ...emptyState(), history: [{ id: 'bad', date: new Date(now).toISOString(), type: 'mixed', correct: 2, total: 1 }] },
     { ...emptyState(), preferences: { theme: 'dark', romaji: 'yes', meaning: true, slow: false } }]) {
     assert.throws(() => parseImport(JSON.stringify(state)), /格式或版本/);

@@ -1,4 +1,4 @@
-import { el, button } from './ui.js';
+import { el, button, optionLanguage } from './ui.js';
 import { storage } from '../core/storage.js';
 
 export function practice(question, materialId, type) {
@@ -14,7 +14,7 @@ export function practice(question, materialId, type) {
       answer: question.answer, options: question.options, explanation: question.explanation }, correct);
     feedback.replaceChildren(el('div', { class: `feedback${correct ? '' : ' incorrect'}` },
       el('strong', {}, correct ? '✓ 答對了' : `✕ 正確答案：${question.answer}`), el('p', {}, question.explanation)));
-  }, { class: 'button button-secondary', lang: 'ja' }));
+  }, { class: 'button button-secondary', lang: optionLanguage(option, type) }));
   panel.append(el('h3', {}, '試著練習'), el('p', {}, question.prompt), el('div', { class: 'practice-options' }, choices), feedback);
   return panel;
 }

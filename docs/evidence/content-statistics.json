@@ -1,0 +1,17 @@
+{
+  "datasets": 18,
+  "counts": {
+    "kana": 208,
+    "vocabulary": 176,
+    "grammar": 26,
+    "conversation": 9
+  },
+  "questionPools": {
+    "kana": 208,
+    "ja-zh": 176,
+    "zh-ja": 176,
+    "kana-romaji": 176,
+    "grammar": 26,
+    "mixed": 419
+  }
+}

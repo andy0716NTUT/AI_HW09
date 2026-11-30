@@ -102,6 +102,7 @@ test('quiz scores actual answers, blocks repeats, persists errors and reviews th
   await page.getByRole('button', { name: '開始測驗', exact: true }).click();
   for (let i = 0; i < 5; i++) {
     await expect(page.locator('.quiz-options .button')).toHaveCount(4);
+    await expect(page.locator('.quiz-options .button').first()).toHaveAttribute('lang', 'zh-Hant');
     const prompt = await page.locator('.quiz-prompt').textContent();
     const response = await page.request.get('data/manifest.json');
     const manifest = await response.json();

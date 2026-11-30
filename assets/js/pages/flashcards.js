@@ -1,6 +1,7 @@
 import { loader } from '../core/data-loader.js';
 import { storage } from '../core/storage.js';
 import { shuffle } from '../core/quiz-engine.js';
+import { isDue } from '../core/scheduler.js';
 import { el, button, pageHeading, selectControl, audioButton, emptyState, badge } from '../components/ui.js';
 
 export async function render(main) {
@@ -9,6 +10,9 @@ export async function render(main) {
   const category = selectControl('教材分類', [['', '全部主題']]);
   const random = el('input', { type: 'checkbox', checked: true });
   const unfamiliar = el('input', { type: 'checkbox', checked: new URLSearchParams(location.search).get('unfamiliar') === '1' });
+  const due = el('input', { type: 'checkbox', checked: new URLSearchParams(location.search).get('due') === '1' });
+  const slow = el('input', { type: 'checkbox', checked: storage.state.preferences.slow,
+    onChange: event => storage.setPreference('slow', event.target.checked) });
   const stage = el('div', { class: 'quiz-container', id: 'flashcard-stage' });
   let deck = [];
   let index = 0;
@@ -23,10 +27,12 @@ export async function render(main) {
   function start() {
     cardDirection = direction.select.value;
     materialType = ['ja-zh', 'zh-ja'].includes(cardDirection) ? 'vocabulary' : 'kana';
-    const mistakes = new Set(Object.values(storage.state.mistakes).map(record => record.question.materialId));
+    const state = storage.state;
+    const mistakes = new Set(Object.values(state.mistakes).filter(record => record.stage === 0).map(record => record.question.materialId));
     deck = (materialType === 'vocabulary' ? vocabulary : kana).filter(item =>
       (!category.select.value || item.category === category.select.value) &&
-      (!unfamiliar.checked || storage.state.familiar[item.id]?.stage === 0 || mistakes.has(item.id)));
+      (!unfamiliar.checked || state.familiar[item.id]?.stage === 0 || mistakes.has(item.id)) &&
+      (!due.checked || (state.familiar[item.id] && isDue(state.familiar[item.id]))));
     if (random.checked) deck = shuffle(deck);
     index = 0;
     flipped = false;
@@ -83,7 +89,8 @@ export async function render(main) {
   });
   main.replaceChildren(pageHeading('A LITTLE PRACTICE, EVERY DAY', '翻一張卡，記住一點。', '給自己一點思考的時間，再看看答案。熟悉度使用簡化間隔排程，並非 SM-2 或 FSRS。'),
     el('div', { class: 'filters' }, direction.node, category.node, el('label', { class: 'check-label' }, random, '隨機順序'),
-      el('label', { class: 'check-label' }, unfamiliar, '只複習不熟悉'), button('載入這組卡片', start)), stage);
+      el('label', { class: 'check-label' }, unfamiliar, '只複習不熟悉'),
+      el('label', { class: 'check-label' }, due, '只複習到期'), el('label', { class: 'check-label' }, slow, '慢速發音'), button('載入這組卡片', start)), stage);
   updateCategories();
   start();
 }

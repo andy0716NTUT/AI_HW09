@@ -1,7 +1,7 @@
 import { loader } from '../core/data-loader.js';
 import { storage } from '../core/storage.js';
 import { createQuestions, QuizSession } from '../core/quiz-engine.js';
-import { el, button, link, pageHeading, selectControl, emptyState } from '../components/ui.js';
+import { el, button, link, pageHeading, selectControl, emptyState, optionLanguage } from '../components/ui.js';
 
 export async function render(main) {
   const manifest = await loader.manifest();
@@ -78,7 +78,7 @@ export async function render(main) {
         el('strong', {}, answer.correct ? '✓ 答對了！' : `✕ 正確答案：${question.answer}`), el('p', {}, question.explanation)));
       next.hidden = false;
       next.focus();
-    }, { class: 'button quiz-option', lang: 'ja' }));
+    }, { class: 'button quiz-option', lang: optionLanguage(option, question.type) }));
     stage.replaceChildren(el('section', { class: 'quiz-panel' },
       el('div', { class: 'quiz-meta' }, el('span', {}, `第 ${session.index + 1} / ${session.questions.length} 題`), button('結束本次測驗', reset, { class: 'button button-quiet' })),
       el('progress', { max: session.questions.length, value: session.answers.length, 'aria-label': '測驗進度' }),

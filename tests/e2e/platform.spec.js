@@ -72,10 +72,14 @@ test('grammar and conversation render examples, unique practice and linked mater
 });
 test('flashcards flip, use keyboard and record a card rating only once', async ({ page }) => {
   await go(page, 'flashcards');
+  await page.getByLabel('隨機順序').uncheck();
+  await page.getByLabel('教材分類').selectOption('greetings');
+  await page.getByRole('button', { name: '載入這組卡片' }).click();
   const card = page.locator('.flashcard');
   const before = await card.locator('.flashcard-word').textContent();
   await card.click();
   await expect(card).toHaveClass(/is-flipped/);
+  await expect(card.locator('.flashcard-label')).toHaveText('答案面');
   await expect(card.locator('.flashcard-word')).not.toHaveText(before);
   await page.getByRole('button', { name: '尚不熟悉', exact: true }).click();
   await expect(page.getByRole('button', { name: '尚不熟悉', exact: true })).toBeDisabled();

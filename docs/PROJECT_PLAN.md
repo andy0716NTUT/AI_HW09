@@ -6,12 +6,12 @@
 |---|---|---|---|---|
 | 0 | 環境與初始化 | PASS | 空 repo、工具版本與使用者檔案已確認；開發文件建立 | gh 缺少，以既有 Git/連接器評估部署 |
 | 1 | AGENTS.md | PASS | 23 章、教材 SOP、3 類任務範例、完成定義均建立並檢查 | 依規範實作 |
-| 2 | 架構與 Schema | PENDING | 尚未實作 | 建立資料與純邏輯 |
-| 3 | UI/UX | PENDING | 尚未實作 | 響應式與明暗主題 |
-| 4 | 基礎教材 | PENDING | 尚未建立 | 150 單字、21 文法、6 會話、五十音 |
-| 5 | 互動 | PENDING | 尚未實作 | 測驗、卡片、storage、複習 |
-| 6 | 品質驗證 | PENDING | 尚未執行 | Schema/unit/E2E/links |
-| 7 | 獨立 Agent 延伸 | PENDING | 尚未執行 | baseline 後隔離上下文委派 |
+| 2 | 架構與 Schema | PASS | 5 份 Schema、manifest、快取 loader、純邏輯引擎；驗證15資料集 | 已通過引用與路徑檢查 |
+| 3 | UI/UX | PASS | 9 頁共用殼層、明暗模式、五種 viewport；首輪 axe 18頁狀態無違規 | 已擷取桌面與手機畫面 |
+| 4 | 基礎教材 | PASS | 156單字、21文法、6會話、208假名（基本各46） | 格式檢查通過；非母語者語意審訂 |
+| 5 | 互動 | PASS | 測驗、卡片、storage、複習、間隔排程、匯出入、二次清除 | 首輪15 E2E通過 |
+| 6 | 品質驗證 | PASS | 穩定基準15 E2E全通過（33.9秒）；20 unit通過、1延伸測試SKIP；139 links無錯 | 未測Lighthouse及實際語音音質 |
+| 7 | 獨立 Agent 延伸 | IN_PROGRESS | 基準教材與測試已保存 | fork_turns=none，只提供任務Prompt |
 | 8 | 文件整理 | PENDING | 初版文件已建立 | 完成後填入實證 |
-| 9 | GitHub Pages | PENDING | 目標 repo 回傳 404；連接器登入為正確帳號 | 建立 repo 與部署 |
+| 9 | GitHub Pages | IN_PROGRESS | 已建立正確帳號的公開AI_HW09；connector確認admin/push權限 | 推送與啟用Pages |
 | 10 | 作業繳交 | PENDING | 尚未整理 | 填入實際 URL 與完整 AGENTS |

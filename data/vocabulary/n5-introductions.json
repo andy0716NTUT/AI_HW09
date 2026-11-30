@@ -1,0 +1,253 @@
+{
+  "id": "n5-introductions",
+  "title": "認識彼此",
+  "items": [
+    {
+      "id": "n5-introductions-001",
+      "word": "私",
+      "kana": "わたし",
+      "romaji": "watashi",
+      "meaning": "我",
+      "partOfSpeech": "pronoun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "私は学生です。",
+        "kana": "わたしはがくせいです。",
+        "romaji": "Watashi wa gakusei desu.",
+        "zh": "我是學生。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-002",
+      "word": "名前",
+      "kana": "なまえ",
+      "romaji": "namae",
+      "meaning": "姓名",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "お名前は何ですか。",
+        "kana": "おなまえはなんですか。",
+        "romaji": "Onamae wa nan desu ka.",
+        "zh": "請問您的名字是什麼？"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-003",
+      "word": "台湾",
+      "kana": "たいわん",
+      "romaji": "Taiwan",
+      "meaning": "台灣",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "台湾から来ました。",
+        "kana": "たいわんからきました。",
+        "romaji": "Taiwan kara kimashita.",
+        "zh": "我來自台灣。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-004",
+      "word": "日本",
+      "kana": "にほん",
+      "romaji": "Nihon",
+      "meaning": "日本",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "日本に行きます。",
+        "kana": "にほんにいきます。",
+        "romaji": "Nihon ni ikimasu.",
+        "zh": "我要去日本。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-005",
+      "word": "学生",
+      "kana": "がくせい",
+      "romaji": "gakusei",
+      "meaning": "學生",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "兄は学生です。",
+        "kana": "あにはがくせいです。",
+        "romaji": "Ani wa gakusei desu.",
+        "zh": "哥哥是學生。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-006",
+      "word": "先生",
+      "kana": "せんせい",
+      "romaji": "sensei",
+      "meaning": "老師；醫師等稱呼",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "田中先生は日本人です。",
+        "kana": "たなかせんせいはにほんじんです。",
+        "romaji": "Tanaka-sensei wa Nihonjin desu.",
+        "zh": "田中老師是日本人。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-007",
+      "word": "友達",
+      "kana": "ともだち",
+      "romaji": "tomodachi",
+      "meaning": "朋友",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "友達と話します。",
+        "kana": "ともだちとはなします。",
+        "romaji": "Tomodachi to hanashimasu.",
+        "zh": "我和朋友說話。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-008",
+      "word": "家族",
+      "kana": "かぞく",
+      "romaji": "kazoku",
+      "meaning": "家人",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "家族は四人です。",
+        "kana": "かぞくはよにんです。",
+        "romaji": "Kazoku wa yonin desu.",
+        "zh": "我家有四個人。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-009",
+      "word": "父",
+      "kana": "ちち",
+      "romaji": "chichi",
+      "meaning": "父親（稱自己的）",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "父は会社員です。",
+        "kana": "ちちはかいしゃいんです。",
+        "romaji": "Chichi wa kaishain desu.",
+        "zh": "我父親是公司職員。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-010",
+      "word": "母",
+      "kana": "はは",
+      "romaji": "haha",
+      "meaning": "母親（稱自己的）",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "母は料理が好きです。",
+        "kana": "はははりょうりがすきです。",
+        "romaji": "Haha wa ryōri ga suki desu.",
+        "zh": "我母親喜歡烹飪。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-011",
+      "word": "兄",
+      "kana": "あに",
+      "romaji": "ani",
+      "meaning": "哥哥（稱自己的）",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "兄は東京にいます。",
+        "kana": "あにはとうきょうにいます。",
+        "romaji": "Ani wa Tōkyō ni imasu.",
+        "zh": "我哥哥在東京。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-012",
+      "word": "姉",
+      "kana": "あね",
+      "romaji": "ane",
+      "meaning": "姊姊（稱自己的）",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "姉は先生です。",
+        "kana": "あねはせんせいです。",
+        "romaji": "Ane wa sensei desu.",
+        "zh": "我姊姊是老師。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    },
+    {
+      "id": "n5-introductions-013",
+      "word": "趣味",
+      "kana": "しゅみ",
+      "romaji": "shumi",
+      "meaning": "興趣",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "introductions",
+      "example": {
+        "ja": "趣味は読書です。",
+        "kana": "しゅみはどくしょです。",
+        "romaji": "Shumi wa dokusho desu.",
+        "zh": "我的興趣是閱讀。"
+      },
+      "tags": [
+        "introductions"
+      ]
+    }
+  ]
+}

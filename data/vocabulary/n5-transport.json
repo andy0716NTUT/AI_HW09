@@ -1,0 +1,253 @@
+{
+  "id": "n5-transport",
+  "title": "出發去旅行",
+  "items": [
+    {
+      "id": "n5-transport-001",
+      "word": "駅",
+      "kana": "えき",
+      "romaji": "eki",
+      "meaning": "車站",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "駅で会います。",
+        "kana": "えきであいます。",
+        "romaji": "Eki de aimasu.",
+        "zh": "我們在車站見面。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-002",
+      "word": "電車",
+      "kana": "でんしゃ",
+      "romaji": "densha",
+      "meaning": "電車",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "電車で行きます。",
+        "kana": "でんしゃでいきます。",
+        "romaji": "Densha de ikimasu.",
+        "zh": "我搭電車去。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-003",
+      "word": "バス",
+      "kana": "バス",
+      "romaji": "basu",
+      "meaning": "公車",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "バスに乗ります。",
+        "kana": "バスにのります。",
+        "romaji": "Basu ni norimasu.",
+        "zh": "我搭公車。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-004",
+      "word": "タクシー",
+      "kana": "タクシー",
+      "romaji": "takushī",
+      "meaning": "計程車",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "タクシーを呼びます。",
+        "kana": "タクシーをよびます。",
+        "romaji": "Takushī o yobimasu.",
+        "zh": "我叫計程車。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-005",
+      "word": "自転車",
+      "kana": "じてんしゃ",
+      "romaji": "jitensha",
+      "meaning": "腳踏車",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "自転車で学校に行きます。",
+        "kana": "じてんしゃでがっこうにいきます。",
+        "romaji": "Jitensha de gakkō ni ikimasu.",
+        "zh": "我騎腳踏車去學校。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-006",
+      "word": "車",
+      "kana": "くるま",
+      "romaji": "kuruma",
+      "meaning": "汽車",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "父の車は白いです。",
+        "kana": "ちちのくるまはしろいです。",
+        "romaji": "Chichi no kuruma wa shiroi desu.",
+        "zh": "父親的車是白色的。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-007",
+      "word": "飛行機",
+      "kana": "ひこうき",
+      "romaji": "hikōki",
+      "meaning": "飛機",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "飛行機で日本に行きます。",
+        "kana": "ひこうきでにほんにいきます。",
+        "romaji": "Hikōki de Nihon ni ikimasu.",
+        "zh": "我搭飛機去日本。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-008",
+      "word": "空港",
+      "kana": "くうこう",
+      "romaji": "kūkō",
+      "meaning": "機場",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "空港に着きました。",
+        "kana": "くうこうにつきました。",
+        "romaji": "Kūkō ni tsukimashita.",
+        "zh": "我到機場了。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-009",
+      "word": "切符",
+      "kana": "きっぷ",
+      "romaji": "kippu",
+      "meaning": "車票",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "切符を買います。",
+        "kana": "きっぷをかいます。",
+        "romaji": "Kippu o kaimasu.",
+        "zh": "我買車票。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-010",
+      "word": "道",
+      "kana": "みち",
+      "romaji": "michi",
+      "meaning": "道路",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "この道を行きます。",
+        "kana": "このみちをいきます。",
+        "romaji": "Kono michi o ikimasu.",
+        "zh": "沿這條路走。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-011",
+      "word": "右",
+      "kana": "みぎ",
+      "romaji": "migi",
+      "meaning": "右邊",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "右に曲がってください。",
+        "kana": "みぎにまがってください。",
+        "romaji": "Migi ni magatte kudasai.",
+        "zh": "請右轉。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-012",
+      "word": "左",
+      "kana": "ひだり",
+      "romaji": "hidari",
+      "meaning": "左邊",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "左に曲がります。",
+        "kana": "ひだりにまがります。",
+        "romaji": "Hidari ni magarimasu.",
+        "zh": "向左轉。"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "n5-transport-013",
+      "word": "地図",
+      "kana": "ちず",
+      "romaji": "chizu",
+      "meaning": "地圖",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "transport",
+      "example": {
+        "ja": "地図を見ます。",
+        "kana": "ちずをみます。",
+        "romaji": "Chizu o mimasu.",
+        "zh": "我看地圖。"
+      },
+      "tags": [
+        "transport"
+      ]
+    }
+  ]
+}

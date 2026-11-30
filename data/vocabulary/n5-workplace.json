@@ -1,0 +1,253 @@
+{
+  "id": "n5-workplace",
+  "title": "走進職場",
+  "items": [
+    {
+      "id": "n5-workplace-001",
+      "word": "会社",
+      "kana": "かいしゃ",
+      "romaji": "kaisha",
+      "meaning": "公司",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "会社に行きます。",
+        "kana": "かいしゃにいきます。",
+        "romaji": "Kaisha ni ikimasu.",
+        "zh": "我要去公司。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-002",
+      "word": "会社員",
+      "kana": "かいしゃいん",
+      "romaji": "kaishain",
+      "meaning": "公司職員",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "父は会社員です。",
+        "kana": "ちちはかいしゃいんです。",
+        "romaji": "Chichi wa kaishain desu.",
+        "zh": "父親是公司職員。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-003",
+      "word": "仕事",
+      "kana": "しごと",
+      "romaji": "shigoto",
+      "meaning": "工作",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "仕事は五時までです。",
+        "kana": "しごとはごじまでです。",
+        "romaji": "Shigoto wa goji made desu.",
+        "zh": "工作到五點。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-004",
+      "word": "会議",
+      "kana": "かいぎ",
+      "romaji": "kaigi",
+      "meaning": "會議",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "会議は三時からです。",
+        "kana": "かいぎはさんじからです。",
+        "romaji": "Kaigi wa sanji kara desu.",
+        "zh": "會議從三點開始。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-005",
+      "word": "休み",
+      "kana": "やすみ",
+      "romaji": "yasumi",
+      "meaning": "休假；休息",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "日曜日は休みです。",
+        "kana": "にちようびはやすみです。",
+        "romaji": "Nichiyōbi wa yasumi desu.",
+        "zh": "星期天放假。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-006",
+      "word": "パソコン",
+      "kana": "パソコン",
+      "romaji": "pasokon",
+      "meaning": "個人電腦",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "パソコンを使います。",
+        "kana": "パソコンをつかいます。",
+        "romaji": "Pasokon o tsukaimasu.",
+        "zh": "我使用電腦。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-007",
+      "word": "メール",
+      "kana": "メール",
+      "romaji": "mēru",
+      "meaning": "電子郵件",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "メールを読みます。",
+        "kana": "メールをよみます。",
+        "romaji": "Mēru o yomimasu.",
+        "zh": "我讀電子郵件。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-008",
+      "word": "書類",
+      "kana": "しょるい",
+      "romaji": "shorui",
+      "meaning": "文件",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "書類を見てください。",
+        "kana": "しょるいをみてください。",
+        "romaji": "Shorui o mite kudasai.",
+        "zh": "請看文件。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-009",
+      "word": "時間",
+      "kana": "じかん",
+      "romaji": "jikan",
+      "meaning": "時間",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "時間がありますか。",
+        "kana": "じかんがありますか。",
+        "romaji": "Jikan ga arimasu ka.",
+        "zh": "你有時間嗎？"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-010",
+      "word": "午前",
+      "kana": "ごぜん",
+      "romaji": "gozen",
+      "meaning": "上午",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "午前九時に始まります。",
+        "kana": "ごぜんくじにはじまります。",
+        "romaji": "Gozen kuji ni hajimarimasu.",
+        "zh": "上午九點開始。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-011",
+      "word": "午後",
+      "kana": "ごご",
+      "romaji": "gogo",
+      "meaning": "下午",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "午後、会社に行きます。",
+        "kana": "ごご、かいしゃにいきます。",
+        "romaji": "Gogo, kaisha ni ikimasu.",
+        "zh": "下午我去公司。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-012",
+      "word": "毎日",
+      "kana": "まいにち",
+      "romaji": "mainichi",
+      "meaning": "每天",
+      "partOfSpeech": "adverb",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "毎日、日本語を勉強します。",
+        "kana": "まいにち、にほんごをべんきょうします。",
+        "romaji": "Mainichi, Nihongo o benkyō shimasu.",
+        "zh": "我每天學日語。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "n5-workplace-013",
+      "word": "人",
+      "kana": "ひと",
+      "romaji": "hito",
+      "meaning": "人",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "workplace",
+      "example": {
+        "ja": "あの人は先生です。",
+        "kana": "あのひとはせんせいです。",
+        "romaji": "Ano hito wa sensei desu.",
+        "zh": "那個人是老師。"
+      },
+      "tags": [
+        "workplace"
+      ]
+    }
+  ]
+}

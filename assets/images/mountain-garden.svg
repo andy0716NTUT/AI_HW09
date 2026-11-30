@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="380" viewBox="0 0 600 380" fill="none">
+  <circle cx="360" cy="126" r="70" fill="#c97661" opacity=".82"/>
+  <path d="M15 321 236 95l158 205 112-113 126 143v50H0Z" fill="#a7b4a5"/>
+  <path d="m236 95-59 61 30-9 18 13 22-19 27 12Z" fill="#f7f5f0"/>
+  <path d="M-20 355c92-53 178-37 268-9s213 25 372-19v53H-20Z" fill="#526d59"/>
+  <path d="M-20 377c150-56 234 30 375-1s177-47 265-13" stroke="#d4dacb" stroke-width="2"/>
+  <path d="M476 322c-35-79 37-164 50-247M500 220l56-35M503 202l-40-28M517 139l37-23M489 254l-35-13" stroke="#3a5444" stroke-width="3"/>
+  <g fill="#71856b"><ellipse cx="558" cy="180" rx="23" ry="10" transform="rotate(-29 558 180)"/><ellipse cx="458" cy="168" rx="22" ry="10" transform="rotate(34 458 168)"/><ellipse cx="553" cy="112" rx="19" ry="9" transform="rotate(-30 553 112)"/><ellipse cx="446" cy="237" rx="21" ry="10" transform="rotate(19 446 237)"/><ellipse cx="526" cy="77" rx="10" ry="22" transform="rotate(20 526 77)"/></g>
+  <g stroke="#7f9684" opacity=".4"><path d="M45 265h85M90 279h70M400 41h75M425 50h90"/></g>
+</svg>

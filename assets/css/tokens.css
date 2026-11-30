@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+  --background: #f7f5f0;
+  --surface: #ffffff;
+  --surface-soft: #efeee7;
+  --primary: #283d35;
+  --primary-soft: #e9eee9;
+  --accent: #b94e48;
+  --accent-soft: #f6eae5;
+  --text: #242824;
+  --muted: #626b65;
+  --border: #dedfd6;
+  --success: #256044;
+  --error: #a93631;
+  --sidebar: #233b32;
+  --sidebar-text: #f6f7ed;
+  --font-sans: 'Noto Sans TC', 'Microsoft JhengHei', 'Yu Gothic', system-ui, sans-serif;
+  --font-ja: 'Noto Sans JP', 'Yu Gothic', 'Hiragino Sans', sans-serif;
+  --font-serif: 'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif JP', 'PMingLiU', serif;
+  --text-small: .875rem;
+  --text-body: 1rem;
+  --text-large: 1.25rem;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --radius: 8px;
+  --radius-small: 4px;
+  --shadow: 0 8px 24px #172b2310;
+  --duration: 160ms;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #18221e;
+  --surface: #202e27;
+  --surface-soft: #28382f;
+  --primary: #c7ddcc;
+  --primary-soft: #304339;
+  --accent: #eda69b;
+  --accent-soft: #462d2a;
+  --text: #edf1e9;
+  --muted: #b0bdb2;
+  --border: #405047;
+  --success: #a3d6b4;
+  --error: #ffb5aa;
+  --sidebar: #111f19;
+  --sidebar-text: #f6f7ed;
+  --shadow: 0 8px 24px #0002;
+}

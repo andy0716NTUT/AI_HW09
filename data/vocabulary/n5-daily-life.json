@@ -1,0 +1,253 @@
+{
+  "id": "n5-daily-life",
+  "title": "日常風景",
+  "items": [
+    {
+      "id": "n5-daily-life-001",
+      "word": "家",
+      "kana": "いえ",
+      "romaji": "ie",
+      "meaning": "家；房子",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "家に帰ります。",
+        "kana": "いえにかえります。",
+        "romaji": "Ie ni kaerimasu.",
+        "zh": "我要回家。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-002",
+      "word": "部屋",
+      "kana": "へや",
+      "romaji": "heya",
+      "meaning": "房間",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "部屋は静かです。",
+        "kana": "へやはしずかです。",
+        "romaji": "Heya wa shizuka desu.",
+        "zh": "房間很安靜。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-003",
+      "word": "机",
+      "kana": "つくえ",
+      "romaji": "tsukue",
+      "meaning": "書桌",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "机の上に本があります。",
+        "kana": "つくえのうえにほんがあります。",
+        "romaji": "Tsukue no ue ni hon ga arimasu.",
+        "zh": "桌上有書。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-004",
+      "word": "椅子",
+      "kana": "いす",
+      "romaji": "isu",
+      "meaning": "椅子",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "椅子に座ります。",
+        "kana": "いすにすわります。",
+        "romaji": "Isu ni suwarimasu.",
+        "zh": "我坐在椅子上。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-005",
+      "word": "窓",
+      "kana": "まど",
+      "romaji": "mado",
+      "meaning": "窗戶",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "窓を開けます。",
+        "kana": "まどをあけます。",
+        "romaji": "Mado o akemasu.",
+        "zh": "我打開窗戶。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-006",
+      "word": "ドア",
+      "kana": "ドア",
+      "romaji": "doa",
+      "meaning": "門",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "ドアを閉めます。",
+        "kana": "ドアをしめます。",
+        "romaji": "Doa o shimemasu.",
+        "zh": "我關門。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-007",
+      "word": "本",
+      "kana": "ほん",
+      "romaji": "hon",
+      "meaning": "書",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "本を読みます。",
+        "kana": "ほんをよみます。",
+        "romaji": "Hon o yomimasu.",
+        "zh": "我看書。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-008",
+      "word": "新聞",
+      "kana": "しんぶん",
+      "romaji": "shinbun",
+      "meaning": "報紙",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "毎朝、新聞を読みます。",
+        "kana": "まいあさ、しんぶんをよみます。",
+        "romaji": "Maiasa, shinbun o yomimasu.",
+        "zh": "我每天早上看報紙。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-009",
+      "word": "電話",
+      "kana": "でんわ",
+      "romaji": "denwa",
+      "meaning": "電話",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "電話をかけます。",
+        "kana": "でんわをかけます。",
+        "romaji": "Denwa o kakemasu.",
+        "zh": "我打電話。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-010",
+      "word": "猫",
+      "kana": "ねこ",
+      "romaji": "neko",
+      "meaning": "貓",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "猫がいます。",
+        "kana": "ねこがいます。",
+        "romaji": "Neko ga imasu.",
+        "zh": "有一隻貓。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-011",
+      "word": "犬",
+      "kana": "いぬ",
+      "romaji": "inu",
+      "meaning": "狗",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "犬と歩きます。",
+        "kana": "いぬとあるきます。",
+        "romaji": "Inu to arukimasu.",
+        "zh": "我和狗一起走路。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-012",
+      "word": "雨",
+      "kana": "あめ",
+      "romaji": "ame",
+      "meaning": "雨",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "今日は雨です。",
+        "kana": "きょうはあめです。",
+        "romaji": "Kyō wa ame desu.",
+        "zh": "今天下雨。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    },
+    {
+      "id": "n5-daily-life-013",
+      "word": "天気",
+      "kana": "てんき",
+      "romaji": "tenki",
+      "meaning": "天氣",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "daily-life",
+      "example": {
+        "ja": "いい天気ですね。",
+        "kana": "いいてんきですね。",
+        "romaji": "Ii tenki desu ne.",
+        "zh": "天氣很好呢。"
+      },
+      "tags": [
+        "daily-life"
+      ]
+    }
+  ]
+}

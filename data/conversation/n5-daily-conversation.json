@@ -1,0 +1,552 @@
+{
+  "id": "n5-daily-conversation",
+  "title": "在日常裡開口",
+  "items": [
+    {
+      "id": "n5-conversation-meeting",
+      "title": "初次見面",
+      "titleJa": "はじめまして",
+      "level": "N5",
+      "category": "daily-conversation",
+      "situation": "在日語交流活動認識新朋友。",
+      "roles": [
+        {
+          "id": "a",
+          "name": "林（學習者）"
+        },
+        {
+          "id": "b",
+          "name": "對話夥伴"
+        }
+      ],
+      "goals": [
+        "彼此問候",
+        "簡單詢問身分"
+      ],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "はじめまして。林です。",
+          "kana": "はじめまして。りんです。",
+          "romaji": "Hajimemashite. Rin desu.",
+          "zh": "初次見面，我姓林。"
+        },
+        {
+          "speaker": "b",
+          "ja": "はじめまして。田中です。",
+          "kana": "はじめまして。たなかです。",
+          "romaji": "Hajimemashite. Tanaka desu.",
+          "zh": "初次見面，我姓田中。"
+        },
+        {
+          "speaker": "a",
+          "ja": "よろしくお願いします。",
+          "kana": "よろしくおねがいします。",
+          "romaji": "Yoroshiku onegaishimasu.",
+          "zh": "請多多指教。"
+        },
+        {
+          "speaker": "b",
+          "ja": "こちらこそ、よろしくお願いします。",
+          "kana": "こちらこそ、よろしくおねがいします。",
+          "romaji": "Kochira koso, yoroshiku onegaishimasu.",
+          "zh": "我才要請您多多指教。"
+        },
+        {
+          "speaker": "a",
+          "ja": "田中さんは学生ですか。",
+          "kana": "たなかさんはがくせいですか。",
+          "romaji": "Tanaka-san wa gakusei desu ka.",
+          "zh": "田中同學是學生嗎？"
+        },
+        {
+          "speaker": "b",
+          "ja": "はい、大学生です。",
+          "kana": "はい、だいがくせいです。",
+          "romaji": "Hai, daigakusei desu.",
+          "zh": "是的，我是大學生。"
+        }
+      ],
+      "vocabularyIds": [
+        "n5-greetings-010",
+        "n5-introductions-005"
+      ],
+      "grammarIds": [
+        "n5-grammar-001",
+        "n5-grammar-003"
+      ],
+      "notes": [
+        "初次見面先自報姓氏；さん可用於不分性別的禮貌稱呼。"
+      ],
+      "questions": [
+        {
+          "id": "n5-conversation-meeting-q1",
+          "prompt": "田中さん是什麼身分？",
+          "options": [
+            "大學生",
+            "醫師",
+            "店員",
+            "司機"
+          ],
+          "answer": "大學生",
+          "explanation": "是的，我是大學生。"
+        }
+      ]
+    },
+    {
+      "id": "n5-conversation-introduction",
+      "title": "聊聊自己",
+      "titleJa": "自己紹介",
+      "level": "N5",
+      "category": "daily-conversation",
+      "situation": "台灣學生向日本交流夥伴介紹自己。",
+      "roles": [
+        {
+          "id": "a",
+          "name": "林（學習者）"
+        },
+        {
+          "id": "b",
+          "name": "對話夥伴"
+        }
+      ],
+      "goals": [
+        "說明出身",
+        "談論語言學習與興趣"
+      ],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "台湾から来ました。",
+          "kana": "たいわんからきました。",
+          "romaji": "Taiwan kara kimashita.",
+          "zh": "我來自台灣。"
+        },
+        {
+          "speaker": "b",
+          "ja": "台湾の学生ですか。",
+          "kana": "たいわんのがくせいですか。",
+          "romaji": "Taiwan no gakusei desu ka.",
+          "zh": "你是台灣的學生嗎？"
+        },
+        {
+          "speaker": "a",
+          "ja": "はい、大学で勉強しています。",
+          "kana": "はい、だいがくでべんきょうしています。",
+          "romaji": "Hai, daigaku de benkyō shite imasu.",
+          "zh": "是的，我在大學讀書。"
+        },
+        {
+          "speaker": "b",
+          "ja": "趣味は何ですか。",
+          "kana": "しゅみはなんですか。",
+          "romaji": "Shumi wa nan desu ka.",
+          "zh": "你的興趣是什麼？"
+        },
+        {
+          "speaker": "a",
+          "ja": "読書です。日本語の本も読みます。",
+          "kana": "どくしょです。にほんごのほんもよみます。",
+          "romaji": "Dokusho desu. Nihongo no hon mo yomimasu.",
+          "zh": "閱讀。我也看日文書。"
+        },
+        {
+          "speaker": "b",
+          "ja": "そうですか。私も本が好きです。",
+          "kana": "そうですか。わたしもほんがすきです。",
+          "romaji": "Sō desu ka. Watashi mo hon ga suki desu.",
+          "zh": "這樣啊，我也喜歡書。"
+        }
+      ],
+      "vocabularyIds": [
+        "n5-introductions-003",
+        "n5-introductions-013"
+      ],
+      "grammarIds": [
+        "n5-grammar-001",
+        "n5-grammar-011"
+      ],
+      "notes": [
+        "〜ています可描述持續狀態或習慣，本對話表示正在就學。"
+      ],
+      "questions": [
+        {
+          "id": "n5-conversation-introduction-q1",
+          "prompt": "台灣學生的興趣是什麼？",
+          "options": [
+            "閱讀",
+            "游泳",
+            "烹飪",
+            "開車"
+          ],
+          "answer": "閱讀",
+          "explanation": "閱讀。我也看日文書。"
+        }
+      ]
+    },
+    {
+      "id": "n5-conversation-restaurant",
+      "title": "在餐廳點餐",
+      "titleJa": "レストランで",
+      "level": "N5",
+      "category": "daily-conversation",
+      "situation": "客人與店員確認餐點與飲料。",
+      "roles": [
+        {
+          "id": "a",
+          "name": "林（學習者）"
+        },
+        {
+          "id": "b",
+          "name": "對話夥伴"
+        }
+      ],
+      "goals": [
+        "提出點餐需求",
+        "選擇飲料"
+      ],
+      "lines": [
+        {
+          "speaker": "b",
+          "ja": "いらっしゃいませ。こちらへどうぞ。",
+          "kana": "いらっしゃいませ。こちらへどうぞ。",
+          "romaji": "Irasshaimase. Kochira e dōzo.",
+          "zh": "歡迎光臨，這邊請。"
+        },
+        {
+          "speaker": "a",
+          "ja": "ありがとうございます。メニューをください。",
+          "kana": "ありがとうございます。メニューをください。",
+          "romaji": "Arigatō gozaimasu. Menyū o kudasai.",
+          "zh": "謝謝，請給我菜單。"
+        },
+        {
+          "speaker": "b",
+          "ja": "はい、どうぞ。",
+          "kana": "はい、どうぞ。",
+          "romaji": "Hai, dōzo.",
+          "zh": "好的，請用。"
+        },
+        {
+          "speaker": "a",
+          "ja": "この魚の料理をお願いします。",
+          "kana": "このさかなのりょうりをおねがいします。",
+          "romaji": "Kono sakana no ryōri o onegaishimasu.",
+          "zh": "我要這道魚料理。"
+        },
+        {
+          "speaker": "b",
+          "ja": "お飲み物は何にしますか。",
+          "kana": "おのみものはなににしますか。",
+          "romaji": "Onomimono wa nani ni shimasu ka.",
+          "zh": "飲料要什麼呢？"
+        },
+        {
+          "speaker": "a",
+          "ja": "水をお願いします。",
+          "kana": "みずをおねがいします。",
+          "romaji": "Mizu o onegaishimasu.",
+          "zh": "請給我水。"
+        }
+      ],
+      "vocabularyIds": [
+        "n5-food-003",
+        "n5-food-001"
+      ],
+      "grammarIds": [
+        "n5-grammar-003",
+        "n5-grammar-006"
+      ],
+      "notes": [
+        "いらっしゃいませ是店員的歡迎語；客人不需以相同句子回應。"
+      ],
+      "questions": [
+        {
+          "id": "n5-conversation-restaurant-q1",
+          "prompt": "客人選了什麼飲料？",
+          "options": [
+            "水",
+            "咖啡",
+            "牛奶",
+            "茶"
+          ],
+          "answer": "水",
+          "explanation": "請給我水。"
+        }
+      ]
+    },
+    {
+      "id": "n5-conversation-shopping",
+      "title": "買一個包包",
+      "titleJa": "買い物",
+      "level": "N5",
+      "category": "daily-conversation",
+      "situation": "在商店詢問價格並購物。",
+      "roles": [
+        {
+          "id": "a",
+          "name": "林（學習者）"
+        },
+        {
+          "id": "b",
+          "name": "對話夥伴"
+        }
+      ],
+      "goals": [
+        "詢問價格",
+        "確認顏色與購買"
+      ],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "すみません。このかばんはいくらですか。",
+          "kana": "すみません。このかばんはいくらですか。",
+          "romaji": "Sumimasen. Kono kaban wa ikura desu ka.",
+          "zh": "不好意思，這個包包多少錢？"
+        },
+        {
+          "speaker": "b",
+          "ja": "三千円です。",
+          "kana": "さんぜんえんです。",
+          "romaji": "Sanzen en desu.",
+          "zh": "三千日圓。"
+        },
+        {
+          "speaker": "a",
+          "ja": "白もありますか。",
+          "kana": "しろもありますか。",
+          "romaji": "Shiro mo arimasu ka.",
+          "zh": "也有白色嗎？"
+        },
+        {
+          "speaker": "b",
+          "ja": "はい、こちらです。",
+          "kana": "はい、こちらです。",
+          "romaji": "Hai, kochira desu.",
+          "zh": "有，在這邊。"
+        },
+        {
+          "speaker": "a",
+          "ja": "では、白のかばんをください。",
+          "kana": "では、しろのかばんをください。",
+          "romaji": "Dewa, shiro no kaban o kudasai.",
+          "zh": "那請給我白色的包包。"
+        },
+        {
+          "speaker": "b",
+          "ja": "ありがとうございます。",
+          "kana": "ありがとうございます。",
+          "romaji": "Arigatō gozaimasu.",
+          "zh": "謝謝您。"
+        }
+      ],
+      "vocabularyIds": [
+        "n5-shopping-005",
+        "n5-questions-009"
+      ],
+      "grammarIds": [
+        "n5-grammar-003",
+        "n5-grammar-010"
+      ],
+      "notes": [
+        "三千讀さんぜん；顏色名詞可用の連接名詞。"
+      ],
+      "questions": [
+        {
+          "id": "n5-conversation-shopping-q1",
+          "prompt": "客人最後買了什麼顏色的包包？",
+          "options": [
+            "白色",
+            "紅色",
+            "黑色",
+            "藍色"
+          ],
+          "answer": "白色",
+          "explanation": "也有白色嗎？"
+        }
+      ]
+    },
+    {
+      "id": "n5-conversation-directions",
+      "title": "車站在哪裡",
+      "titleJa": "駅はどこですか",
+      "level": "N5",
+      "category": "daily-conversation",
+      "situation": "在路上詢問前往車站的方向。",
+      "roles": [
+        {
+          "id": "a",
+          "name": "林（學習者）"
+        },
+        {
+          "id": "b",
+          "name": "對話夥伴"
+        }
+      ],
+      "goals": [
+        "詢問位置",
+        "理解直走與轉彎"
+      ],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "すみません。駅はどこですか。",
+          "kana": "すみません。えきはどこですか。",
+          "romaji": "Sumimasen. Eki wa doko desu ka.",
+          "zh": "不好意思，車站在哪裡？"
+        },
+        {
+          "speaker": "b",
+          "ja": "この道をまっすぐ行ってください。",
+          "kana": "このみちをまっすぐいってください。",
+          "romaji": "Kono michi o massugu itte kudasai.",
+          "zh": "請沿這條路直走。"
+        },
+        {
+          "speaker": "a",
+          "ja": "まっすぐですね。",
+          "kana": "まっすぐですね。",
+          "romaji": "Massugu desu ne.",
+          "zh": "直走，對吧？"
+        },
+        {
+          "speaker": "b",
+          "ja": "はい。それから、右に曲がってください。",
+          "kana": "はい。それから、みぎにまがってください。",
+          "romaji": "Hai. Sorekara, migi ni magatte kudasai.",
+          "zh": "對，接著請右轉。"
+        },
+        {
+          "speaker": "a",
+          "ja": "駅は右にありますか。",
+          "kana": "えきはみぎにありますか。",
+          "romaji": "Eki wa migi ni arimasu ka.",
+          "zh": "車站在右邊嗎？"
+        },
+        {
+          "speaker": "b",
+          "ja": "はい、右にあります。",
+          "kana": "はい、みぎにあります。",
+          "romaji": "Hai, migi ni arimasu.",
+          "zh": "是的，在右邊。"
+        }
+      ],
+      "vocabularyIds": [
+        "n5-transport-001",
+        "n5-transport-011"
+      ],
+      "grammarIds": [
+        "n5-grammar-009",
+        "n5-grammar-019"
+      ],
+      "notes": [
+        "道を行く的を表示移動經過的路徑，與受詞を用法不同。"
+      ],
+      "questions": [
+        {
+          "id": "n5-conversation-directions-q1",
+          "prompt": "直走之後應該怎麼做？",
+          "options": [
+            "右轉",
+            "左轉",
+            "搭飛機",
+            "回家"
+          ],
+          "answer": "右轉",
+          "explanation": "對，接著請右轉。"
+        }
+      ]
+    },
+    {
+      "id": "n5-conversation-office",
+      "title": "第一天到公司",
+      "titleJa": "会社で",
+      "level": "N5",
+      "category": "daily-conversation",
+      "situation": "實習生第一天向公司前輩確認行程。",
+      "roles": [
+        {
+          "id": "a",
+          "name": "林（學習者）"
+        },
+        {
+          "id": "b",
+          "name": "對話夥伴"
+        }
+      ],
+      "goals": [
+        "職場問候",
+        "確認會議時間"
+      ],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "おはようございます。",
+          "kana": "おはようございます。",
+          "romaji": "Ohayō gozaimasu.",
+          "zh": "早安。"
+        },
+        {
+          "speaker": "b",
+          "ja": "おはようございます。今日はよろしくお願いします。",
+          "kana": "おはようございます。きょうはよろしくおねがいします。",
+          "romaji": "Ohayō gozaimasu. Kyō wa yoroshiku onegaishimasu.",
+          "zh": "早安，今天請多多指教。"
+        },
+        {
+          "speaker": "a",
+          "ja": "会議は何時からですか。",
+          "kana": "かいぎはなんじからですか。",
+          "romaji": "Kaigi wa nanji kara desu ka.",
+          "zh": "會議幾點開始？"
+        },
+        {
+          "speaker": "b",
+          "ja": "十時からです。この書類を見てください。",
+          "kana": "じゅうじからです。このしょるいをみてください。",
+          "romaji": "Jūji kara desu. Kono shorui o mite kudasai.",
+          "zh": "十點開始。請看這份文件。"
+        },
+        {
+          "speaker": "a",
+          "ja": "はい、わかりました。",
+          "kana": "はい、わかりました。",
+          "romaji": "Hai, wakarimashita.",
+          "zh": "好的，我知道了。"
+        },
+        {
+          "speaker": "b",
+          "ja": "わからないことは聞いてください。",
+          "kana": "わからないことはきいてください。",
+          "romaji": "Wakaranai koto wa kiite kudasai.",
+          "zh": "有不懂的地方請詢問。"
+        }
+      ],
+      "vocabularyIds": [
+        "n5-workplace-004",
+        "n5-workplace-008"
+      ],
+      "grammarIds": [
+        "n5-grammar-007",
+        "n5-grammar-019"
+      ],
+      "notes": [
+        "わかりました表示已理解。此處為基礎禮貌交流，正式職場用語另於延伸單元說明。"
+      ],
+      "questions": [
+        {
+          "id": "n5-conversation-office-q1",
+          "prompt": "會議幾點開始？",
+          "options": [
+            "十點",
+            "九點",
+            "三點",
+            "五點"
+          ],
+          "answer": "十點",
+          "explanation": "十點開始。請看這份文件。"
+        }
+      ]
+    }
+  ]
+}

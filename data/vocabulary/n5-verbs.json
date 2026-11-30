@@ -1,0 +1,253 @@
+{
+  "id": "n5-verbs",
+  "title": "讓句子動起來",
+  "items": [
+    {
+      "id": "n5-verbs-001",
+      "word": "行く",
+      "kana": "いく",
+      "romaji": "iku",
+      "meaning": "去",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "明日、学校に行きます。",
+        "kana": "あした、がっこうにいきます。",
+        "romaji": "Ashita, gakkō ni ikimasu.",
+        "zh": "明天我要去學校。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-002",
+      "word": "来る",
+      "kana": "くる",
+      "romaji": "kuru",
+      "meaning": "來",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "友達が来ます。",
+        "kana": "ともだちがきます。",
+        "romaji": "Tomodachi ga kimasu.",
+        "zh": "朋友要來。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-003",
+      "word": "帰る",
+      "kana": "かえる",
+      "romaji": "kaeru",
+      "meaning": "回去",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "六時に帰ります。",
+        "kana": "ろくじにかえります。",
+        "romaji": "Rokuji ni kaerimasu.",
+        "zh": "我六點回去。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-004",
+      "word": "食べる",
+      "kana": "たべる",
+      "romaji": "taberu",
+      "meaning": "吃",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "朝ご飯を食べます。",
+        "kana": "あさごはんをたべます。",
+        "romaji": "Asagohan o tabemasu.",
+        "zh": "我吃早餐。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-005",
+      "word": "飲む",
+      "kana": "のむ",
+      "romaji": "nomu",
+      "meaning": "喝",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "水を飲みます。",
+        "kana": "みずをのみます。",
+        "romaji": "Mizu o nomimasu.",
+        "zh": "我喝水。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-006",
+      "word": "見る",
+      "kana": "みる",
+      "romaji": "miru",
+      "meaning": "看",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "映画を見ます。",
+        "kana": "えいがをみます。",
+        "romaji": "Eiga o mimasu.",
+        "zh": "我看電影。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-007",
+      "word": "聞く",
+      "kana": "きく",
+      "romaji": "kiku",
+      "meaning": "聽；詢問",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "音楽を聞きます。",
+        "kana": "おんがくをききます。",
+        "romaji": "Ongaku o kikimasu.",
+        "zh": "我聽音樂。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-008",
+      "word": "話す",
+      "kana": "はなす",
+      "romaji": "hanasu",
+      "meaning": "說話",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "日本語で話します。",
+        "kana": "にほんごではなします。",
+        "romaji": "Nihongo de hanashimasu.",
+        "zh": "我用日語說話。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-009",
+      "word": "読む",
+      "kana": "よむ",
+      "romaji": "yomu",
+      "meaning": "閱讀",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "本を読みます。",
+        "kana": "ほんをよみます。",
+        "romaji": "Hon o yomimasu.",
+        "zh": "我看書。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-010",
+      "word": "書く",
+      "kana": "かく",
+      "romaji": "kaku",
+      "meaning": "寫",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "名前を書いてください。",
+        "kana": "なまえをかいてください。",
+        "romaji": "Namae o kaite kudasai.",
+        "zh": "請寫名字。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-011",
+      "word": "買う",
+      "kana": "かう",
+      "romaji": "kau",
+      "meaning": "買",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "パンを買います。",
+        "kana": "パンをかいます。",
+        "romaji": "Pan o kaimasu.",
+        "zh": "我買麵包。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-012",
+      "word": "働く",
+      "kana": "はたらく",
+      "romaji": "hataraku",
+      "meaning": "工作（動詞）",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "会社で働きます。",
+        "kana": "かいしゃではたらきます。",
+        "romaji": "Kaisha de hatarakimasu.",
+        "zh": "我在公司工作。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "n5-verbs-013",
+      "word": "勉強する",
+      "kana": "べんきょうする",
+      "romaji": "benkyō suru",
+      "meaning": "學習；讀書",
+      "partOfSpeech": "verb",
+      "level": "N5",
+      "category": "verbs",
+      "example": {
+        "ja": "毎晩、勉強します。",
+        "kana": "まいばん、べんきょうします。",
+        "romaji": "Maiban, benkyō shimasu.",
+        "zh": "我每天晚上讀書。"
+      },
+      "tags": [
+        "verbs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "n5-time",
+  "title": "數字與時間",
+  "items": [
+    {
+      "id": "n5-time-001",
+      "word": "一",
+      "kana": "いち",
+      "romaji": "ichi",
+      "meaning": "一",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "りんごを一つください。",
+        "kana": "りんごをひとつください。",
+        "romaji": "Ringo o hitotsu kudasai.",
+        "zh": "請給我一顆蘋果。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-002",
+      "word": "二",
+      "kana": "に",
+      "romaji": "ni",
+      "meaning": "二",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "二時に会います。",
+        "kana": "にじにあいます。",
+        "romaji": "Niji ni aimasu.",
+        "zh": "兩點見面。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-003",
+      "word": "三",
+      "kana": "さん",
+      "romaji": "san",
+      "meaning": "三",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "三時に帰ります。",
+        "kana": "さんじにかえります。",
+        "romaji": "Sanji ni kaerimasu.",
+        "zh": "三點回去。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-004",
+      "word": "四",
+      "kana": "よん",
+      "romaji": "yon",
+      "meaning": "四",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "四人で行きます。",
+        "kana": "よにんでいきます。",
+        "romaji": "Yonin de ikimasu.",
+        "zh": "我們四個人一起去。"
+      },
+      "tags": [
+        "time"
+      ],
+      "notes": "數字會隨助數詞改變讀音：四時よじ、七時しちじ、九時くじ；請連同語境記憶。"
+    },
+    {
+      "id": "n5-time-005",
+      "word": "五",
+      "kana": "ご",
+      "romaji": "go",
+      "meaning": "五",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "五時に起きます。",
+        "kana": "ごじにおきます。",
+        "romaji": "Goji ni okimasu.",
+        "zh": "五點起床。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-006",
+      "word": "六",
+      "kana": "ろく",
+      "romaji": "roku",
+      "meaning": "六",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "六時に食べます。",
+        "kana": "ろくじにたべます。",
+        "romaji": "Rokuji ni tabemasu.",
+        "zh": "六點吃飯。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-007",
+      "word": "七",
+      "kana": "なな",
+      "romaji": "nana",
+      "meaning": "七",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "七時に出ます。",
+        "kana": "しちじにでます。",
+        "romaji": "Shichiji ni demasu.",
+        "zh": "七點出門。"
+      },
+      "tags": [
+        "time"
+      ],
+      "notes": "數字會隨助數詞改變讀音：四時よじ、七時しちじ、九時くじ；請連同語境記憶。"
+    },
+    {
+      "id": "n5-time-008",
+      "word": "八",
+      "kana": "はち",
+      "romaji": "hachi",
+      "meaning": "八",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "八時から勉強します。",
+        "kana": "はちじからべんきょうします。",
+        "romaji": "Hachiji kara benkyō shimasu.",
+        "zh": "從八點開始讀書。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-009",
+      "word": "九",
+      "kana": "きゅう",
+      "romaji": "kyū",
+      "meaning": "九",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "九時に寝ます。",
+        "kana": "くじにねます。",
+        "romaji": "Kuji ni nemasu.",
+        "zh": "九點睡覺。"
+      },
+      "tags": [
+        "time"
+      ],
+      "notes": "數字會隨助數詞改變讀音：四時よじ、七時しちじ、九時くじ；請連同語境記憶。"
+    },
+    {
+      "id": "n5-time-010",
+      "word": "十",
+      "kana": "じゅう",
+      "romaji": "jū",
+      "meaning": "十",
+      "partOfSpeech": "number",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "十時まで働きます。",
+        "kana": "じゅうじまではたらきます。",
+        "romaji": "Jūji made hatarakimasu.",
+        "zh": "工作到十點。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-011",
+      "word": "今日",
+      "kana": "きょう",
+      "romaji": "kyō",
+      "meaning": "今天",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "今日は月曜日です。",
+        "kana": "きょうはげつようびです。",
+        "romaji": "Kyō wa getsuyōbi desu.",
+        "zh": "今天是星期一。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-012",
+      "word": "明日",
+      "kana": "あした",
+      "romaji": "ashita",
+      "meaning": "明天",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "明日は休みです。",
+        "kana": "あしたはやすみです。",
+        "romaji": "Ashita wa yasumi desu.",
+        "zh": "明天放假。"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "n5-time-013",
+      "word": "昨日",
+      "kana": "きのう",
+      "romaji": "kinō",
+      "meaning": "昨天",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "time",
+      "example": {
+        "ja": "昨日は雨でした。",
+        "kana": "きのうはあめでした。",
+        "romaji": "Kinō wa ame deshita.",
+        "zh": "昨天下雨。"
+      },
+      "tags": [
+        "time"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "n5-adjectives",
+  "title": "描述眼前的世界",
+  "items": [
+    {
+      "id": "n5-adjectives-001",
+      "word": "大きい",
+      "kana": "おおきい",
+      "romaji": "ōkii",
+      "meaning": "大的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "大きいかばんです。",
+        "kana": "おおきいかばんです。",
+        "romaji": "Ōkii kaban desu.",
+        "zh": "這是大包包。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-002",
+      "word": "小さい",
+      "kana": "ちいさい",
+      "romaji": "chiisai",
+      "meaning": "小的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "小さい猫がいます。",
+        "kana": "ちいさいねこがいます。",
+        "romaji": "Chiisai neko ga imasu.",
+        "zh": "有一隻小貓。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-003",
+      "word": "新しい",
+      "kana": "あたらしい",
+      "romaji": "atarashii",
+      "meaning": "新的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "新しい本です。",
+        "kana": "あたらしいほんです。",
+        "romaji": "Atarashii hon desu.",
+        "zh": "這是新書。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-004",
+      "word": "古い",
+      "kana": "ふるい",
+      "romaji": "furui",
+      "meaning": "舊的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "古い家に住んでいます。",
+        "kana": "ふるいいえにすんでいます。",
+        "romaji": "Furui ie ni sunde imasu.",
+        "zh": "我住在老房子裡。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-005",
+      "word": "高い",
+      "kana": "たかい",
+      "romaji": "takai",
+      "meaning": "高的；昂貴的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "この時計は高いです。",
+        "kana": "このとけいはたかいです。",
+        "romaji": "Kono tokei wa takai desu.",
+        "zh": "這支手錶很貴。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-006",
+      "word": "安い",
+      "kana": "やすい",
+      "romaji": "yasui",
+      "meaning": "便宜的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "このパンは安いです。",
+        "kana": "このパンはやすいです。",
+        "romaji": "Kono pan wa yasui desu.",
+        "zh": "這個麵包很便宜。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-007",
+      "word": "暑い",
+      "kana": "あつい",
+      "romaji": "atsui",
+      "meaning": "炎熱的（氣溫）",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "今日は暑いです。",
+        "kana": "きょうはあついです。",
+        "romaji": "Kyō wa atsui desu.",
+        "zh": "今天很熱。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-008",
+      "word": "寒い",
+      "kana": "さむい",
+      "romaji": "samui",
+      "meaning": "寒冷的（氣溫）",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "冬は寒いです。",
+        "kana": "ふゆはさむいです。",
+        "romaji": "Fuyu wa samui desu.",
+        "zh": "冬天很冷。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-009",
+      "word": "おいしい",
+      "kana": "おいしい",
+      "romaji": "oishii",
+      "meaning": "好吃的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "この料理はおいしいです。",
+        "kana": "このりょうりはおいしいです。",
+        "romaji": "Kono ryōri wa oishii desu.",
+        "zh": "這道菜很好吃。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-010",
+      "word": "忙しい",
+      "kana": "いそがしい",
+      "romaji": "isogashii",
+      "meaning": "忙碌的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "今日は忙しいです。",
+        "kana": "きょうはいそがしいです。",
+        "romaji": "Kyō wa isogashii desu.",
+        "zh": "今天很忙。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-011",
+      "word": "楽しい",
+      "kana": "たのしい",
+      "romaji": "tanoshii",
+      "meaning": "快樂的；有趣的",
+      "partOfSpeech": "i-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "日本語の授業は楽しいです。",
+        "kana": "にほんごのじゅぎょうはたのしいです。",
+        "romaji": "Nihongo no jugyō wa tanoshii desu.",
+        "zh": "日語課很有趣。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-012",
+      "word": "静か",
+      "kana": "しずか",
+      "romaji": "shizuka",
+      "meaning": "安靜的",
+      "partOfSpeech": "na-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "静かな部屋です。",
+        "kana": "しずかなへやです。",
+        "romaji": "Shizuka na heya desu.",
+        "zh": "這是安靜的房間。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "n5-adjectives-013",
+      "word": "好き",
+      "kana": "すき",
+      "romaji": "suki",
+      "meaning": "喜歡的",
+      "partOfSpeech": "na-adjective",
+      "level": "N5",
+      "category": "adjectives",
+      "example": {
+        "ja": "猫が好きです。",
+        "kana": "ねこがすきです。",
+        "romaji": "Neko ga suki desu.",
+        "zh": "我喜歡貓。"
+      },
+      "tags": [
+        "adjectives"
+      ]
+    }
+  ]
+}

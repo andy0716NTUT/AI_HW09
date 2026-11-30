@@ -1,0 +1,253 @@
+{
+  "id": "n5-food",
+  "title": "餐桌上的日語",
+  "items": [
+    {
+      "id": "n5-food-001",
+      "word": "水",
+      "kana": "みず",
+      "romaji": "mizu",
+      "meaning": "水",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "水を飲みます。",
+        "kana": "みずをのみます。",
+        "romaji": "Mizu o nomimasu.",
+        "zh": "我喝水。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-002",
+      "word": "お茶",
+      "kana": "おちゃ",
+      "romaji": "ocha",
+      "meaning": "茶",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "お茶をください。",
+        "kana": "おちゃをください。",
+        "romaji": "Ocha o kudasai.",
+        "zh": "請給我茶。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-003",
+      "word": "コーヒー",
+      "kana": "コーヒー",
+      "romaji": "kōhī",
+      "meaning": "咖啡",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "コーヒーが好きです。",
+        "kana": "コーヒーがすきです。",
+        "romaji": "Kōhī ga suki desu.",
+        "zh": "我喜歡咖啡。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-004",
+      "word": "ご飯",
+      "kana": "ごはん",
+      "romaji": "gohan",
+      "meaning": "飯；餐食",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "ご飯を食べます。",
+        "kana": "ごはんをたべます。",
+        "romaji": "Gohan o tabemasu.",
+        "zh": "我吃飯。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-005",
+      "word": "パン",
+      "kana": "パン",
+      "romaji": "pan",
+      "meaning": "麵包",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "朝、パンを食べます。",
+        "kana": "あさ、パンをたべます。",
+        "romaji": "Asa, pan o tabemasu.",
+        "zh": "早上我吃麵包。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-006",
+      "word": "魚",
+      "kana": "さかな",
+      "romaji": "sakana",
+      "meaning": "魚",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "魚を買います。",
+        "kana": "さかなをかいます。",
+        "romaji": "Sakana o kaimasu.",
+        "zh": "我買魚。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-007",
+      "word": "肉",
+      "kana": "にく",
+      "romaji": "niku",
+      "meaning": "肉",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "肉を食べます。",
+        "kana": "にくをたべます。",
+        "romaji": "Niku o tabemasu.",
+        "zh": "我吃肉。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-008",
+      "word": "野菜",
+      "kana": "やさい",
+      "romaji": "yasai",
+      "meaning": "蔬菜",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "野菜を洗います。",
+        "kana": "やさいをあらいます。",
+        "romaji": "Yasai o araimasu.",
+        "zh": "我洗蔬菜。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-009",
+      "word": "卵",
+      "kana": "たまご",
+      "romaji": "tamago",
+      "meaning": "蛋",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "卵を二つ買います。",
+        "kana": "たまごをふたつかいます。",
+        "romaji": "Tamago o futatsu kaimasu.",
+        "zh": "我買兩顆蛋。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-010",
+      "word": "牛乳",
+      "kana": "ぎゅうにゅう",
+      "romaji": "gyūnyū",
+      "meaning": "牛奶",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "毎日、牛乳を飲みます。",
+        "kana": "まいにち、ぎゅうにゅうをのみます。",
+        "romaji": "Mainichi, gyūnyū o nomimasu.",
+        "zh": "我每天喝牛奶。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-011",
+      "word": "りんご",
+      "kana": "りんご",
+      "romaji": "ringo",
+      "meaning": "蘋果",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "りんごは赤いです。",
+        "kana": "りんごはあかいです。",
+        "romaji": "Ringo wa akai desu.",
+        "zh": "蘋果是紅色的。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-012",
+      "word": "料理",
+      "kana": "りょうり",
+      "romaji": "ryōri",
+      "meaning": "料理；烹飪",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "日本の料理が好きです。",
+        "kana": "にほんのりょうりがすきです。",
+        "romaji": "Nihon no ryōri ga suki desu.",
+        "zh": "我喜歡日本料理。"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "n5-food-013",
+      "word": "レストラン",
+      "kana": "レストラン",
+      "romaji": "resutoran",
+      "meaning": "餐廳",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "food",
+      "example": {
+        "ja": "レストランで食べます。",
+        "kana": "レストランでたべます。",
+        "romaji": "Resutoran de tabemasu.",
+        "zh": "我在餐廳吃飯。"
+      },
+      "tags": [
+        "food"
+      ]
+    }
+  ]
+}

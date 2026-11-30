@@ -1,0 +1,254 @@
+{
+  "id": "n5-questions",
+  "title": "把好奇說出口",
+  "items": [
+    {
+      "id": "n5-questions-001",
+      "word": "何",
+      "kana": "なに",
+      "romaji": "nani",
+      "meaning": "什麼",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "何を食べますか。",
+        "kana": "なにをたべますか。",
+        "romaji": "Nani o tabemasu ka.",
+        "zh": "你要吃什麼？"
+      },
+      "tags": [
+        "questions"
+      ],
+      "notes": "接續不同詞時讀音可能變為なん，例如何時（なんじ）。"
+    },
+    {
+      "id": "n5-questions-002",
+      "word": "誰",
+      "kana": "だれ",
+      "romaji": "dare",
+      "meaning": "誰",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "あの人は誰ですか。",
+        "kana": "あのひとはだれですか。",
+        "romaji": "Ano hito wa dare desu ka.",
+        "zh": "那個人是誰？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-003",
+      "word": "どこ",
+      "kana": "どこ",
+      "romaji": "doko",
+      "meaning": "哪裡",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "駅はどこですか。",
+        "kana": "えきはどこですか。",
+        "romaji": "Eki wa doko desu ka.",
+        "zh": "車站在哪裡？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-004",
+      "word": "いつ",
+      "kana": "いつ",
+      "romaji": "itsu",
+      "meaning": "什麼時候",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "いつ日本に行きますか。",
+        "kana": "いつにほんにいきますか。",
+        "romaji": "Itsu Nihon ni ikimasu ka.",
+        "zh": "你什麼時候去日本？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-005",
+      "word": "どうして",
+      "kana": "どうして",
+      "romaji": "dōshite",
+      "meaning": "為什麼",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "どうして日本語を勉強しますか。",
+        "kana": "どうしてにほんごをべんきょうしますか。",
+        "romaji": "Dōshite Nihongo o benkyō shimasu ka.",
+        "zh": "你為什麼學日語？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-006",
+      "word": "どう",
+      "kana": "どう",
+      "romaji": "dō",
+      "meaning": "如何；怎麼樣",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "日本の生活はどうですか。",
+        "kana": "にほんのせいかつはどうですか。",
+        "romaji": "Nihon no seikatsu wa dō desu ka.",
+        "zh": "日本的生活怎麼樣？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-007",
+      "word": "どれ",
+      "kana": "どれ",
+      "romaji": "dore",
+      "meaning": "哪一個（獨立使用）",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "あなたのかばんはどれですか。",
+        "kana": "あなたのかばんはどれですか。",
+        "romaji": "Anata no kaban wa dore desu ka.",
+        "zh": "哪個是你的包包？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-008",
+      "word": "どの",
+      "kana": "どの",
+      "romaji": "dono",
+      "meaning": "哪個（後接名詞）",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "どの本を読みますか。",
+        "kana": "どのほんをよみますか。",
+        "romaji": "Dono hon o yomimasu ka.",
+        "zh": "你要讀哪本書？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-009",
+      "word": "いくら",
+      "kana": "いくら",
+      "romaji": "ikura",
+      "meaning": "多少錢",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "この時計はいくらですか。",
+        "kana": "このとけいはいくらですか。",
+        "romaji": "Kono tokei wa ikura desu ka.",
+        "zh": "這支手錶多少錢？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-010",
+      "word": "いくつ",
+      "kana": "いくつ",
+      "romaji": "ikutsu",
+      "meaning": "幾個；幾歲",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "りんごはいくつありますか。",
+        "kana": "りんごはいくつありますか。",
+        "romaji": "Ringo wa ikutsu arimasu ka.",
+        "zh": "有幾顆蘋果？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-011",
+      "word": "どちら",
+      "kana": "どちら",
+      "romaji": "dochira",
+      "meaning": "哪一邊；哪位（較禮貌）",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "駅はどちらですか。",
+        "kana": "えきはどちらですか。",
+        "romaji": "Eki wa dochira desu ka.",
+        "zh": "請問車站在哪個方向？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-012",
+      "word": "何時",
+      "kana": "なんじ",
+      "romaji": "nanji",
+      "meaning": "幾點",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "今、何時ですか。",
+        "kana": "いま、なんじですか。",
+        "romaji": "Ima, nanji desu ka.",
+        "zh": "現在幾點？"
+      },
+      "tags": [
+        "questions"
+      ]
+    },
+    {
+      "id": "n5-questions-013",
+      "word": "何人",
+      "kana": "なんにん",
+      "romaji": "nannin",
+      "meaning": "幾個人",
+      "partOfSpeech": "question",
+      "level": "N5",
+      "category": "questions",
+      "example": {
+        "ja": "家族は何人ですか。",
+        "kana": "かぞくはなんにんですか。",
+        "romaji": "Kazoku wa nannin desu ka.",
+        "zh": "你家有幾個人？"
+      },
+      "tags": [
+        "questions"
+      ]
+    }
+  ]
+}

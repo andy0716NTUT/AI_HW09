@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "datasets": [
+    {
+      "id": "n5-greetings",
+      "type": "vocabulary",
+      "title": "問候與禮貌",
+      "level": "N5",
+      "category": "greetings",
+      "path": "data/vocabulary/n5-greetings.json",
+      "order": 0
+    },
+    {
+      "id": "n5-introductions",
+      "type": "vocabulary",
+      "title": "認識彼此",
+      "level": "N5",
+      "category": "introductions",
+      "path": "data/vocabulary/n5-introductions.json",
+      "order": 1
+    },
+    {
+      "id": "n5-time",
+      "type": "vocabulary",
+      "title": "數字與時間",
+      "level": "N5",
+      "category": "time",
+      "path": "data/vocabulary/n5-time.json",
+      "order": 2
+    },
+    {
+      "id": "n5-daily-life",
+      "type": "vocabulary",
+      "title": "日常風景",
+      "level": "N5",
+      "category": "daily-life",
+      "path": "data/vocabulary/n5-daily-life.json",
+      "order": 3
+    },
+    {
+      "id": "n5-food",
+      "type": "vocabulary",
+      "title": "餐桌上的日語",
+      "level": "N5",
+      "category": "food",
+      "path": "data/vocabulary/n5-food.json",
+      "order": 4
+    },
+    {
+      "id": "n5-transport",
+      "type": "vocabulary",
+      "title": "出發去旅行",
+      "level": "N5",
+      "category": "transport",
+      "path": "data/vocabulary/n5-transport.json",
+      "order": 5
+    },
+    {
+      "id": "n5-shopping",
+      "type": "vocabulary",
+      "title": "生活與購物",
+      "level": "N5",
+      "category": "shopping",
+      "path": "data/vocabulary/n5-shopping.json",
+      "order": 6
+    },
+    {
+      "id": "n5-school",
+      "type": "vocabulary",
+      "title": "在學校裡",
+      "level": "N5",
+      "category": "school",
+      "path": "data/vocabulary/n5-school.json",
+      "order": 7
+    },
+    {
+      "id": "n5-workplace",
+      "type": "vocabulary",
+      "title": "走進職場",
+      "level": "N5",
+      "category": "workplace",
+      "path": "data/vocabulary/n5-workplace.json",
+      "order": 8
+    },
+    {
+      "id": "n5-verbs",
+      "type": "vocabulary",
+      "title": "讓句子動起來",
+      "level": "N5",
+      "category": "verbs",
+      "path": "data/vocabulary/n5-verbs.json",
+      "order": 9
+    },
+    {
+      "id": "n5-adjectives",
+      "type": "vocabulary",
+      "title": "描述眼前的世界",
+      "level": "N5",
+      "category": "adjectives",
+      "path": "data/vocabulary/n5-adjectives.json",
+      "order": 10
+    },
+    {
+      "id": "n5-questions",
+      "type": "vocabulary",
+      "title": "把好奇說出口",
+      "level": "N5",
+      "category": "questions",
+      "path": "data/vocabulary/n5-questions.json",
+      "order": 11
+    },
+    {
+      "id": "n5-kana-foundation",
+      "type": "kana",
+      "title": "五十音與延伸音",
+      "level": "N5",
+      "category": "kana-foundation",
+      "path": "data/kana/n5-kana-foundation.json",
+      "order": 12
+    },
+    {
+      "id": "n5-grammar-basics",
+      "type": "grammar",
+      "title": "從一句話開始",
+      "level": "N5",
+      "category": "grammar-basics",
+      "path": "data/grammar/n5-grammar-basics.json",
+      "order": 13
+    },
+    {
+      "id": "n5-daily-conversation",
+      "type": "conversation",
+      "title": "在日常裡開口",
+      "level": "N5",
+      "category": "daily-conversation",
+      "path": "data/conversation/n5-daily-conversation.json",
+      "order": 14
+    }
+  ]
+}

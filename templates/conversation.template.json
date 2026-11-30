@@ -1,0 +1,97 @@
+{
+  "id": "example-conversation",
+  "title": "完整格式範例（複製後修改 ID）",
+  "items": [
+    {
+      "id": "n5-conversation-meeting",
+      "title": "初次見面",
+      "titleJa": "はじめまして",
+      "level": "N5",
+      "category": "daily-conversation",
+      "situation": "在日語交流活動認識新朋友。",
+      "roles": [
+        {
+          "id": "a",
+          "name": "林（學習者）"
+        },
+        {
+          "id": "b",
+          "name": "對話夥伴"
+        }
+      ],
+      "goals": [
+        "彼此問候",
+        "簡單詢問身分"
+      ],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "はじめまして。林です。",
+          "kana": "はじめまして。りんです。",
+          "romaji": "Hajimemashite. Rin desu.",
+          "zh": "初次見面，我姓林。"
+        },
+        {
+          "speaker": "b",
+          "ja": "はじめまして。田中です。",
+          "kana": "はじめまして。たなかです。",
+          "romaji": "Hajimemashite. Tanaka desu.",
+          "zh": "初次見面，我姓田中。"
+        },
+        {
+          "speaker": "a",
+          "ja": "よろしくお願いします。",
+          "kana": "よろしくおねがいします。",
+          "romaji": "Yoroshiku onegaishimasu.",
+          "zh": "請多多指教。"
+        },
+        {
+          "speaker": "b",
+          "ja": "こちらこそ、よろしくお願いします。",
+          "kana": "こちらこそ、よろしくおねがいします。",
+          "romaji": "Kochira koso, yoroshiku onegaishimasu.",
+          "zh": "我才要請您多多指教。"
+        },
+        {
+          "speaker": "a",
+          "ja": "田中さんは学生ですか。",
+          "kana": "たなかさんはがくせいですか。",
+          "romaji": "Tanaka-san wa gakusei desu ka.",
+          "zh": "田中同學是學生嗎？"
+        },
+        {
+          "speaker": "b",
+          "ja": "はい、大学生です。",
+          "kana": "はい、だいがくせいです。",
+          "romaji": "Hai, daigakusei desu.",
+          "zh": "是的，我是大學生。"
+        }
+      ],
+      "vocabularyIds": [
+        "n5-greetings-010",
+        "n5-introductions-005"
+      ],
+      "grammarIds": [
+        "n5-grammar-001",
+        "n5-grammar-003"
+      ],
+      "notes": [
+        "初次見面先自報姓氏；さん可用於不分性別的禮貌稱呼。"
+      ],
+      "questions": [
+        {
+          "id": "n5-conversation-meeting-q1",
+          "prompt": "田中さん是什麼身分？",
+          "options": [
+            "大學生",
+            "醫師",
+            "店員",
+            "司機"
+          ],
+          "answer": "大學生",
+          "explanation": "是的，我是大學生。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,846 @@
+{
+  "id": "n5-grammar-basics",
+  "title": "從一句話開始",
+  "items": [
+    {
+      "id": "n5-grammar-001",
+      "title": "〜です",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "是……；禮貌地描述名詞",
+      "structure": "名詞 + です",
+      "explanation": "以敬體介紹身分或描述事物。です不等於所有情況都能套用的「是」。",
+      "examples": [
+        {
+          "ja": "私は学生です。",
+          "kana": "わたしはがくせいです。",
+          "romaji": "Watashi wa gakusei desu.",
+          "zh": "我是學生。"
+        },
+        {
+          "ja": "これは本です。",
+          "kana": "これはほんです。",
+          "romaji": "Kore wa hon desu.",
+          "zh": "這是書。"
+        }
+      ],
+      "commonMistakes": [
+        "動詞後不可直接加です，例如行くです不正確。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-001-q1",
+          "prompt": "「私は学生（　）。」填入禮貌的肯定句尾。",
+          "options": [
+            "です",
+            "を",
+            "に",
+            "が"
+          ],
+          "answer": "です",
+          "explanation": "以敬體介紹身分或描述事物。です不等於所有情況都能套用的「是」。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-002",
+      "title": "〜ではありません",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "不是……",
+      "structure": "名詞 + ではありません",
+      "explanation": "名詞句的禮貌否定；口語也可說じゃありません。",
+      "examples": [
+        {
+          "ja": "私は先生ではありません。",
+          "kana": "わたしはせんせいではありません。",
+          "romaji": "Watashi wa sensei dewa arimasen.",
+          "zh": "我不是老師。"
+        },
+        {
+          "ja": "今日は休みではありません。",
+          "kana": "きょうはやすみではありません。",
+          "romaji": "Kyō wa yasumi dewa arimasen.",
+          "zh": "今天不放假。"
+        }
+      ],
+      "commonMistakes": [
+        "不要將名詞否定寫成学生ません。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-002-q1",
+          "prompt": "「私は先生（　）。」選擇「不是」的禮貌說法。",
+          "options": [
+            "ではありません",
+            "です",
+            "でした",
+            "も"
+          ],
+          "answer": "ではありません",
+          "explanation": "名詞句的禮貌否定；口語也可說じゃありません。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-003",
+      "title": "〜ですか",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "禮貌問句",
+      "structure": "名詞 + ですか",
+      "explanation": "句尾か表示疑問；日文常省略已知主題。",
+      "examples": [
+        {
+          "ja": "学生ですか。",
+          "kana": "がくせいですか。",
+          "romaji": "Gakusei desu ka.",
+          "zh": "你是學生嗎？"
+        },
+        {
+          "ja": "これは辞書ですか。",
+          "kana": "これはじしょですか。",
+          "romaji": "Kore wa jisho desu ka.",
+          "zh": "這是字典嗎？"
+        }
+      ],
+      "commonMistakes": [
+        "日文疑問句不需倒裝主詞。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-003-q1",
+          "prompt": "將「学生です」改成禮貌問句，應加哪個句尾助詞？",
+          "options": [
+            "か",
+            "を",
+            "へ",
+            "の"
+          ],
+          "answer": "か",
+          "explanation": "句尾か表示疑問；日文常省略已知主題。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-004",
+      "title": "は：主題",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "提示正在談論的主題",
+      "structure": "主題 + は + 敘述",
+      "explanation": "助詞は讀wa。常介紹已知主題，不能一律解釋成主詞標記。",
+      "examples": [
+        {
+          "ja": "私は学生です。",
+          "kana": "わたしはがくせいです。",
+          "romaji": "Watashi wa gakusei desu.",
+          "zh": "我是學生。"
+        },
+        {
+          "ja": "今日は寒いです。",
+          "kana": "きょうはさむいです。",
+          "romaji": "Kyō wa samui desu.",
+          "zh": "今天很冷。"
+        }
+      ],
+      "commonMistakes": [
+        "は作助詞讀wa，不讀ha。が則常引介新資訊或焦點。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-004-q1",
+          "prompt": "「私（　）学生です。」提示「我」為談話主題。",
+          "options": [
+            "は",
+            "を",
+            "へ",
+            "と"
+          ],
+          "answer": "は",
+          "explanation": "助詞は讀wa。常介紹已知主題，不能一律解釋成主詞標記。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-005",
+      "title": "が：焦點與主體",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "標示新資訊或存在的主體",
+      "structure": "名詞 + が + 敘述",
+      "explanation": "在存在句中標記存在的事物，回答「誰」時也常用が。",
+      "examples": [
+        {
+          "ja": "猫がいます。",
+          "kana": "ねこがいます。",
+          "romaji": "Neko ga imasu.",
+          "zh": "有貓。"
+        },
+        {
+          "ja": "雨が降っています。",
+          "kana": "あめがふっています。",
+          "romaji": "Ame ga futte imasu.",
+          "zh": "正在下雨。"
+        }
+      ],
+      "commonMistakes": [
+        "は與が不能機械互換；要依主題與焦點判斷。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-005-q1",
+          "prompt": "「猫（　）います。」選擇存在句中標示主體的助詞。",
+          "options": [
+            "が",
+            "を",
+            "へ",
+            "で"
+          ],
+          "answer": "が",
+          "explanation": "在存在句中標記存在的事物，回答「誰」時也常用が。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-006",
+      "title": "を：受詞",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "標示動作的直接對象",
+      "structure": "名詞 + を + 他動詞",
+      "explanation": "助詞を讀o；用來標示吃、喝、讀等動作的對象。",
+      "examples": [
+        {
+          "ja": "水を飲みます。",
+          "kana": "みずをのみます。",
+          "romaji": "Mizu o nomimasu.",
+          "zh": "我喝水。"
+        },
+        {
+          "ja": "本を読みます。",
+          "kana": "ほんをよみます。",
+          "romaji": "Hon o yomimasu.",
+          "zh": "我看書。"
+        }
+      ],
+      "commonMistakes": [
+        "存在句不能用「猫をいます」。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-006-q1",
+          "prompt": "「本（　）読みます。」請填入受詞助詞。",
+          "options": [
+            "を",
+            "が",
+            "へ",
+            "に"
+          ],
+          "answer": "を",
+          "explanation": "助詞を讀o；用來標示吃、喝、讀等動作的對象。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-007",
+      "title": "に：時間與到達點",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "標示具體時間或目的地",
+      "structure": "時間／地點 + に + 動詞",
+      "explanation": "具體時刻常用に；移動到達點也可用に。今日、明日通常不加時間に。",
+      "examples": [
+        {
+          "ja": "七時に起きます。",
+          "kana": "しちじにおきます。",
+          "romaji": "Shichiji ni okimasu.",
+          "zh": "七點起床。"
+        },
+        {
+          "ja": "学校に行きます。",
+          "kana": "がっこうにいきます。",
+          "romaji": "Gakkō ni ikimasu.",
+          "zh": "去學校。"
+        }
+      ],
+      "commonMistakes": [
+        "動作發生場所通常用で，存在場所用に。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-007-q1",
+          "prompt": "「七時（　）起きます。」標示具體時間。",
+          "options": [
+            "に",
+            "を",
+            "で",
+            "と"
+          ],
+          "answer": "に",
+          "explanation": "具體時刻常用に；移動到達點也可用に。今日、明日通常不加時間に。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-008",
+      "title": "で：場所與工具",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "標示動作場所或手段",
+      "structure": "場所／工具 + で + 動詞",
+      "explanation": "で可表示在哪裡做動作，也可表示工具或交通方式。",
+      "examples": [
+        {
+          "ja": "図書館で勉強します。",
+          "kana": "としょかんでべんきょうします。",
+          "romaji": "Toshokan de benkyō shimasu.",
+          "zh": "在圖書館讀書。"
+        },
+        {
+          "ja": "電車で行きます。",
+          "kana": "でんしゃでいきます。",
+          "romaji": "Densha de ikimasu.",
+          "zh": "搭電車去。"
+        }
+      ],
+      "commonMistakes": [
+        "存在場所不能說「教室でいます」；應說教室にいます。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-008-q1",
+          "prompt": "「図書館（　）本を読みます。」標記動作發生場所。",
+          "options": [
+            "で",
+            "に",
+            "を",
+            "が"
+          ],
+          "answer": "で",
+          "explanation": "で可表示在哪裡做動作，也可表示工具或交通方式。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-009",
+      "title": "へ：移動方向",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "表示移動的方向",
+      "structure": "地點 + へ + 移動動詞",
+      "explanation": "助詞へ讀e，著重朝向目的地方向；に可著重到達點。",
+      "examples": [
+        {
+          "ja": "日本へ行きます。",
+          "kana": "にほんへいきます。",
+          "romaji": "Nihon e ikimasu.",
+          "zh": "去日本。"
+        },
+        {
+          "ja": "家へ帰ります。",
+          "kana": "いえへかえります。",
+          "romaji": "Ie e kaerimasu.",
+          "zh": "回家。"
+        }
+      ],
+      "commonMistakes": [
+        "へ作助詞讀e，不讀he。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-009-q1",
+          "prompt": "「学校へ行きます」中的へ應讀作？",
+          "options": [
+            "e",
+            "he",
+            "ha",
+            "o"
+          ],
+          "answer": "e",
+          "explanation": "助詞へ讀e，著重朝向目的地方向；に可著重到達點。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-010",
+      "title": "の：連接名詞",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "所屬或名詞修飾關係",
+      "structure": "名詞 + の + 名詞",
+      "explanation": "用於所屬、種類等名詞關係，不能用來直接連接所有形容詞。",
+      "examples": [
+        {
+          "ja": "私の本です。",
+          "kana": "わたしのほんです。",
+          "romaji": "Watashi no hon desu.",
+          "zh": "這是我的書。"
+        },
+        {
+          "ja": "日本語の先生です。",
+          "kana": "にほんごのせんせいです。",
+          "romaji": "Nihongo no sensei desu.",
+          "zh": "是日語老師。"
+        }
+      ],
+      "commonMistakes": [
+        "い形容詞直接修飾名詞，例如新しい本，不說新しいの本。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-010-q1",
+          "prompt": "「私（　）本です。」表達「我的書」。",
+          "options": [
+            "の",
+            "を",
+            "へ",
+            "で"
+          ],
+          "answer": "の",
+          "explanation": "用於所屬、種類等名詞關係，不能用來直接連接所有形容詞。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-011",
+      "title": "も：也",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "追加相同情況",
+      "structure": "名詞 + も + 敘述",
+      "explanation": "用於也符合前述情況，通常取代は或が。",
+      "examples": [
+        {
+          "ja": "私も学生です。",
+          "kana": "わたしもがくせいです。",
+          "romaji": "Watashi mo gakusei desu.",
+          "zh": "我也是學生。"
+        },
+        {
+          "ja": "これも本です。",
+          "kana": "これもほんです。",
+          "romaji": "Kore mo hon desu.",
+          "zh": "這也是書。"
+        }
+      ],
+      "commonMistakes": [
+        "一般主題追加用「私も」，不要寫「私はも」。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-011-q1",
+          "prompt": "「私（　）学生です。」要表達「我也是學生」。",
+          "options": [
+            "も",
+            "の",
+            "を",
+            "へ"
+          ],
+          "answer": "も",
+          "explanation": "用於也符合前述情況，通常取代は或が。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-012",
+      "title": "と：和；一起",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "完整列舉或共同動作者",
+      "structure": "名詞 + と + 名詞／動詞",
+      "explanation": "列舉名詞或指出一起行動的對象。",
+      "examples": [
+        {
+          "ja": "パンと卵を買います。",
+          "kana": "パンとたまごをかいます。",
+          "romaji": "Pan to tamago o kaimasu.",
+          "zh": "買麵包和蛋。"
+        },
+        {
+          "ja": "友達と行きます。",
+          "kana": "ともだちといきます。",
+          "romaji": "Tomodachi to ikimasu.",
+          "zh": "和朋友一起去。"
+        }
+      ],
+      "commonMistakes": [
+        "と用於完整列舉；只舉例部分項目可用や。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-012-q1",
+          "prompt": "「友達（　）学校に行きます。」表達和朋友一起。",
+          "options": [
+            "と",
+            "を",
+            "へ",
+            "の"
+          ],
+          "answer": "と",
+          "explanation": "列舉名詞或指出一起行動的對象。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-013",
+      "title": "あります／います",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "描述事物存在",
+      "structure": "場所 + に + 名詞 + が + あります／います",
+      "explanation": "無生命事物常用あります，人及動物用います。",
+      "examples": [
+        {
+          "ja": "机の上に本があります。",
+          "kana": "つくえのうえにほんがあります。",
+          "romaji": "Tsukue no ue ni hon ga arimasu.",
+          "zh": "桌上有書。"
+        },
+        {
+          "ja": "教室に先生がいます。",
+          "kana": "きょうしつにせんせいがいます。",
+          "romaji": "Kyōshitsu ni sensei ga imasu.",
+          "zh": "老師在教室裡。"
+        }
+      ],
+      "commonMistakes": [
+        "人和動物通常不用あります。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-013-q1",
+          "prompt": "「教室に先生が（　）。」應選擇？",
+          "options": [
+            "います",
+            "あります",
+            "です",
+            "します"
+          ],
+          "answer": "います",
+          "explanation": "無生命事物常用あります，人及動物用います。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-014",
+      "title": "〜ます",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "動詞的禮貌非過去式",
+      "structure": "動詞ます形",
+      "explanation": "用於現在習慣或未來動作，依語境判斷時間；不是一律現在進行。",
+      "examples": [
+        {
+          "ja": "毎日、本を読みます。",
+          "kana": "まいにち、ほんをよみます。",
+          "romaji": "Mainichi, hon o yomimasu.",
+          "zh": "每天看書。"
+        },
+        {
+          "ja": "明日、日本に行きます。",
+          "kana": "あした、にほんにいきます。",
+          "romaji": "Ashita, Nihon ni ikimasu.",
+          "zh": "明天去日本。"
+        }
+      ],
+      "commonMistakes": [
+        "動詞分組有不同變化，不可將辭書形直接加ます。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-014-q1",
+          "prompt": "「食べる」的禮貌非過去式是？",
+          "options": [
+            "食べます",
+            "食べるます",
+            "食べでした",
+            "食べです"
+          ],
+          "answer": "食べます",
+          "explanation": "用於現在習慣或未來動作，依語境判斷時間；不是一律現在進行。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-015",
+      "title": "〜ません",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "動詞的禮貌非過去否定",
+      "structure": "動詞ます形去ます + ません",
+      "explanation": "表示不做某動作或沒有某習慣。",
+      "examples": [
+        {
+          "ja": "肉を食べません。",
+          "kana": "にくをたべません。",
+          "romaji": "Niku o tabemasen.",
+          "zh": "我不吃肉。"
+        },
+        {
+          "ja": "今日は行きません。",
+          "kana": "きょうはいきません。",
+          "romaji": "Kyō wa ikimasen.",
+          "zh": "今天不去。"
+        }
+      ],
+      "commonMistakes": [
+        "名詞否定要用ではありません，不能套用ません。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-015-q1",
+          "prompt": "「飲みます」改成禮貌非過去否定是？",
+          "options": [
+            "飲みません",
+            "飲みました",
+            "飲むません",
+            "飲みです"
+          ],
+          "answer": "飲みません",
+          "explanation": "表示不做某動作或沒有某習慣。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-016",
+      "title": "〜ました",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "動詞的禮貌過去式",
+      "structure": "動詞ます形去ます + ました",
+      "explanation": "表示已完成的過去動作。",
+      "examples": [
+        {
+          "ja": "昨日、本を買いました。",
+          "kana": "きのう、ほんをかいました。",
+          "romaji": "Kinō, hon o kaimashita.",
+          "zh": "昨天買了書。"
+        },
+        {
+          "ja": "朝ご飯を食べました。",
+          "kana": "あさごはんをたべました。",
+          "romaji": "Asagohan o tabemashita.",
+          "zh": "吃過早餐了。"
+        }
+      ],
+      "commonMistakes": [
+        "不要用ますでした表示動詞過去。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-016-q1",
+          "prompt": "「行きます」的禮貌過去式是？",
+          "options": [
+            "行きました",
+            "行きますでした",
+            "行きません",
+            "行くでした"
+          ],
+          "answer": "行きました",
+          "explanation": "表示已完成的過去動作。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-017",
+      "title": "〜ませんでした",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "動詞的禮貌過去否定",
+      "structure": "動詞ます形去ます + ませんでした",
+      "explanation": "表示過去沒有做某動作。",
+      "examples": [
+        {
+          "ja": "昨日は勉強しませんでした。",
+          "kana": "きのうはべんきょうしませんでした。",
+          "romaji": "Kinō wa benkyō shimasen deshita.",
+          "zh": "昨天沒有讀書。"
+        },
+        {
+          "ja": "朝ご飯を食べませんでした。",
+          "kana": "あさごはんをたべませんでした。",
+          "romaji": "Asagohan o tabemasen deshita.",
+          "zh": "我沒有吃早餐。"
+        }
+      ],
+      "commonMistakes": [
+        "否定過去是ませんでした，不是ましたません。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-017-q1",
+          "prompt": "「昨日、行き（　）。」表達昨天沒有去。",
+          "options": [
+            "ませんでした",
+            "ます",
+            "ました",
+            "ませんです"
+          ],
+          "answer": "ませんでした",
+          "explanation": "表示過去沒有做某動作。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-018",
+      "title": "〜たいです",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "想做某動作",
+      "structure": "動詞ます形去ます + たいです",
+      "explanation": "表達自己的願望；問對方意願時注意場合。",
+      "examples": [
+        {
+          "ja": "日本に行きたいです。",
+          "kana": "にほんにいきたいです。",
+          "romaji": "Nihon ni ikitai desu.",
+          "zh": "我想去日本。"
+        },
+        {
+          "ja": "水を飲みたいです。",
+          "kana": "みずをのみたいです。",
+          "romaji": "Mizu o nomitai desu.",
+          "zh": "我想喝水。"
+        }
+      ],
+      "commonMistakes": [
+        "不能直接將辭書形加たい。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-018-q1",
+          "prompt": "「食べる」表達「想吃」是？",
+          "options": [
+            "食べたいです",
+            "食べるたいです",
+            "食べてたいです",
+            "食べますたいです"
+          ],
+          "answer": "食べたいです",
+          "explanation": "表達自己的願望；問對方意願時注意場合。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-019",
+      "title": "〜てください",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "請對方做某事",
+      "structure": "動詞て形 + ください",
+      "explanation": "禮貌請求，但對上位者有時仍需更委婉的說法。",
+      "examples": [
+        {
+          "ja": "名前を書いてください。",
+          "kana": "なまえをかいてください。",
+          "romaji": "Namae o kaite kudasai.",
+          "zh": "請寫名字。"
+        },
+        {
+          "ja": "ここで待ってください。",
+          "kana": "ここでまってください。",
+          "romaji": "Koko de matte kudasai.",
+          "zh": "請在這裡等。"
+        }
+      ],
+      "commonMistakes": [
+        "動詞須先改為て形；不是書くください。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-019-q1",
+          "prompt": "「書く」加上請求句型是？",
+          "options": [
+            "書いてください",
+            "書くください",
+            "書きますください",
+            "書いたください"
+          ],
+          "answer": "書いてください",
+          "explanation": "禮貌請求，但對上位者有時仍需更委婉的說法。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-020",
+      "title": "〜てもいいです",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "可以做某事",
+      "structure": "動詞て形 + もいいです",
+      "explanation": "表示許可，句尾加か可詢問是否允許。",
+      "examples": [
+        {
+          "ja": "ここに座ってもいいですか。",
+          "kana": "ここにすわってもいいですか。",
+          "romaji": "Koko ni suwatte mo ii desu ka.",
+          "zh": "可以坐這裡嗎？"
+        },
+        {
+          "ja": "写真を撮ってもいいです。",
+          "kana": "しゃしんをとってもいいです。",
+          "romaji": "Shashin o totte mo ii desu.",
+          "zh": "可以拍照。"
+        }
+      ],
+      "commonMistakes": [
+        "もいい表示許可，不能解釋成必須。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-020-q1",
+          "prompt": "「座ってもいいですか」的意思是？",
+          "options": [
+            "可以坐嗎？",
+            "必須坐下。",
+            "不要坐。",
+            "已經坐了。"
+          ],
+          "answer": "可以坐嗎？",
+          "explanation": "表示許可，句尾加か可詢問是否允許。"
+        }
+      ]
+    },
+    {
+      "id": "n5-grammar-021",
+      "title": "い形容詞與な形容詞",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "修飾名詞的兩種方式",
+      "structure": "い形容詞 + 名詞／な形容詞 + な + 名詞",
+      "explanation": "い形容詞直接修飾名詞；な形容詞加な。きれい雖以い結尾仍是な形容詞。",
+      "examples": [
+        {
+          "ja": "新しい本です。",
+          "kana": "あたらしいほんです。",
+          "romaji": "Atarashii hon desu.",
+          "zh": "這是新書。"
+        },
+        {
+          "ja": "静かな部屋です。",
+          "kana": "しずかなへやです。",
+          "romaji": "Shizuka na heya desu.",
+          "zh": "這是安靜的房間。"
+        }
+      ],
+      "commonMistakes": [
+        "不要說静かの部屋；きれいな部屋才正確。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-021-q1",
+          "prompt": "「静か（　）部屋」應填入？",
+          "options": [
+            "な",
+            "の",
+            "い",
+            "を"
+          ],
+          "answer": "な",
+          "explanation": "い形容詞直接修飾名詞；な形容詞加な。きれい雖以い結尾仍是な形容詞。"
+        }
+      ]
+    }
+  ]
+}

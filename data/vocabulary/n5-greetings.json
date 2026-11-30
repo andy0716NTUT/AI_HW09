@@ -1,0 +1,254 @@
+{
+  "id": "n5-greetings",
+  "title": "問候與禮貌",
+  "items": [
+    {
+      "id": "n5-greetings-001",
+      "word": "こんにちは",
+      "kana": "こんにちは",
+      "romaji": "konnichiwa",
+      "meaning": "你好",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "こんにちは、田中さん。",
+        "kana": "こんにちは、たなかさん。",
+        "romaji": "Konnichiwa, Tanaka-san.",
+        "zh": "田中先生，你好。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-002",
+      "word": "おはようございます",
+      "kana": "おはようございます",
+      "romaji": "ohayō gozaimasu",
+      "meaning": "早安",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "先生、おはようございます。",
+        "kana": "せんせい、おはようございます。",
+        "romaji": "Sensei, ohayō gozaimasu.",
+        "zh": "老師，早安。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-003",
+      "word": "こんばんは",
+      "kana": "こんばんは",
+      "romaji": "konbanwa",
+      "meaning": "晚上好",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "こんばんは、寒いですね。",
+        "kana": "こんばんは、さむいですね。",
+        "romaji": "Konbanwa, samui desu ne.",
+        "zh": "晚上好，天氣很冷呢。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-004",
+      "word": "ありがとうございます",
+      "kana": "ありがとうございます",
+      "romaji": "arigatō gozaimasu",
+      "meaning": "謝謝您",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "今日はありがとうございます。",
+        "kana": "きょうはありがとうございます。",
+        "romaji": "Kyō wa arigatō gozaimasu.",
+        "zh": "今天謝謝您。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-005",
+      "word": "すみません",
+      "kana": "すみません",
+      "romaji": "sumimasen",
+      "meaning": "不好意思；對不起",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "すみません、駅はどこですか。",
+        "kana": "すみません、えきはどこですか。",
+        "romaji": "Sumimasen, eki wa doko desu ka.",
+        "zh": "不好意思，車站在哪裡？"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-006",
+      "word": "さようなら",
+      "kana": "さようなら",
+      "romaji": "sayōnara",
+      "meaning": "再見",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "先生、さようなら。",
+        "kana": "せんせい、さようなら。",
+        "romaji": "Sensei, sayōnara.",
+        "zh": "老師，再見。"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "notes": "多用於正式告別或較長時間不再見；同事下班常用お先に失礼します。"
+    },
+    {
+      "id": "n5-greetings-007",
+      "word": "おやすみなさい",
+      "kana": "おやすみなさい",
+      "romaji": "oyasuminasai",
+      "meaning": "晚安（睡前）",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "もう寝ます。おやすみなさい。",
+        "kana": "もうねます。おやすみなさい。",
+        "romaji": "Mō nemasu. Oyasuminasai.",
+        "zh": "我要睡了，晚安。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-008",
+      "word": "いただきます",
+      "kana": "いただきます",
+      "romaji": "itadakimasu",
+      "meaning": "我開動了",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "では、いただきます。",
+        "kana": "では、いただきます。",
+        "romaji": "Dewa, itadakimasu.",
+        "zh": "那麼，我開動了。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-009",
+      "word": "ごちそうさまでした",
+      "kana": "ごちそうさまでした",
+      "romaji": "gochisōsama deshita",
+      "meaning": "謝謝招待（餐後）",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "おいしかったです。ごちそうさまでした。",
+        "kana": "おいしかったです。ごちそうさまでした。",
+        "romaji": "Oishikatta desu. Gochisōsama deshita.",
+        "zh": "很好吃，謝謝招待。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-010",
+      "word": "はじめまして",
+      "kana": "はじめまして",
+      "romaji": "hajimemashite",
+      "meaning": "初次見面",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "はじめまして、林です。",
+        "kana": "はじめまして、りんです。",
+        "romaji": "Hajimemashite, Rin desu.",
+        "zh": "初次見面，我姓林。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-011",
+      "word": "お願いします",
+      "kana": "おねがいします",
+      "romaji": "onegaishimasu",
+      "meaning": "麻煩您了",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "これをお願いします。",
+        "kana": "これをおねがいします。",
+        "romaji": "Kore o onegaishimasu.",
+        "zh": "麻煩給我這個。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-012",
+      "word": "どうぞ",
+      "kana": "どうぞ",
+      "romaji": "dōzo",
+      "meaning": "請（勸請對方）",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "どうぞ、座ってください。",
+        "kana": "どうぞ、すわってください。",
+        "romaji": "Dōzo, suwatte kudasai.",
+        "zh": "請坐。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    },
+    {
+      "id": "n5-greetings-013",
+      "word": "大丈夫",
+      "kana": "だいじょうぶ",
+      "romaji": "daijōbu",
+      "meaning": "沒問題；不要緊",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "私は大丈夫です。",
+        "kana": "わたしはだいじょうぶです。",
+        "romaji": "Watashi wa daijōbu desu.",
+        "zh": "我沒事。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    }
+  ]
+}

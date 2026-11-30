@@ -1,0 +1,16 @@
+{
+  "name": "nihongo-learning-hub",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "資料驅動的繁體中文日語自學平台",
+  "scripts": {
+    "dev": "python scripts/serve.py --port 4173",
+    "test": "node --test tests/unit/*.test.js",
+    "test:e2e": "playwright test",
+    "validate": "python scripts/validate_content.py",
+    "check:links": "python scripts/check_links.py",
+    "build": "python scripts/build.py"
+  },
+  "devDependencies": { "@playwright/test": "1.58.2", "@axe-core/playwright": "4.11.1" }
+}

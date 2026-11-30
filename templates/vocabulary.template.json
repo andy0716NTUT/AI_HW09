@@ -1,0 +1,25 @@
+{
+  "id": "example-vocabulary",
+  "title": "完整格式範例（複製後修改 ID）",
+  "items": [
+    {
+      "id": "n5-greetings-001",
+      "word": "こんにちは",
+      "kana": "こんにちは",
+      "romaji": "konnichiwa",
+      "meaning": "你好",
+      "partOfSpeech": "expression",
+      "level": "N5",
+      "category": "greetings",
+      "example": {
+        "ja": "こんにちは、田中さん。",
+        "kana": "こんにちは、たなかさん。",
+        "romaji": "Konnichiwa, Tanaka-san.",
+        "zh": "田中先生，你好。"
+      },
+      "tags": [
+        "greetings"
+      ]
+    }
+  ]
+}

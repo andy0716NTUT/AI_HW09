@@ -1,0 +1,46 @@
+{
+  "id": "example-grammar",
+  "title": "完整格式範例（複製後修改 ID）",
+  "items": [
+    {
+      "id": "n5-grammar-001",
+      "title": "〜です",
+      "level": "N5",
+      "category": "grammar-basics",
+      "meaning": "是……；禮貌地描述名詞",
+      "structure": "名詞 + です",
+      "explanation": "以敬體介紹身分或描述事物。です不等於所有情況都能套用的「是」。",
+      "examples": [
+        {
+          "ja": "私は学生です。",
+          "kana": "わたしはがくせいです。",
+          "romaji": "Watashi wa gakusei desu.",
+          "zh": "我是學生。"
+        },
+        {
+          "ja": "これは本です。",
+          "kana": "これはほんです。",
+          "romaji": "Kore wa hon desu.",
+          "zh": "這是書。"
+        }
+      ],
+      "commonMistakes": [
+        "動詞後不可直接加です，例如行くです不正確。"
+      ],
+      "questions": [
+        {
+          "id": "n5-grammar-001-q1",
+          "prompt": "「私は学生（　）。」填入禮貌的肯定句尾。",
+          "options": [
+            "です",
+            "を",
+            "に",
+            "が"
+          ],
+          "answer": "です",
+          "explanation": "以敬體介紹身分或描述事物。です不等於所有情況都能套用的「是」。"
+        }
+      ]
+    }
+  ]
+}

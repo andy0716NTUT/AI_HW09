@@ -1,0 +1,253 @@
+{
+  "id": "n5-shopping",
+  "title": "生活與購物",
+  "items": [
+    {
+      "id": "n5-shopping-001",
+      "word": "店",
+      "kana": "みせ",
+      "romaji": "mise",
+      "meaning": "商店",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "この店は安いです。",
+        "kana": "このみせはやすいです。",
+        "romaji": "Kono mise wa yasui desu.",
+        "zh": "這家店很便宜。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-002",
+      "word": "お金",
+      "kana": "おかね",
+      "romaji": "okane",
+      "meaning": "錢",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "お金があります。",
+        "kana": "おかねがあります。",
+        "romaji": "Okane ga arimasu.",
+        "zh": "我有錢。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-003",
+      "word": "円",
+      "kana": "えん",
+      "romaji": "en",
+      "meaning": "日圓",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "これは百円です。",
+        "kana": "これはひゃくえんです。",
+        "romaji": "Kore wa hyakuen desu.",
+        "zh": "這是一百日圓。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-004",
+      "word": "財布",
+      "kana": "さいふ",
+      "romaji": "saifu",
+      "meaning": "錢包",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "財布はかばんの中です。",
+        "kana": "さいふはかばんのなかです。",
+        "romaji": "Saifu wa kaban no naka desu.",
+        "zh": "錢包在包包裡。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-005",
+      "word": "かばん",
+      "kana": "かばん",
+      "romaji": "kaban",
+      "meaning": "包包",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "このかばんをください。",
+        "kana": "このかばんをください。",
+        "romaji": "Kono kaban o kudasai.",
+        "zh": "請給我這個包包。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-006",
+      "word": "靴",
+      "kana": "くつ",
+      "romaji": "kutsu",
+      "meaning": "鞋子",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "新しい靴を買いました。",
+        "kana": "あたらしいくつをかいました。",
+        "romaji": "Atarashii kutsu o kaimashita.",
+        "zh": "我買了新鞋。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-007",
+      "word": "服",
+      "kana": "ふく",
+      "romaji": "fuku",
+      "meaning": "衣服",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "服を洗います。",
+        "kana": "ふくをあらいます。",
+        "romaji": "Fuku o araimasu.",
+        "zh": "我洗衣服。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-008",
+      "word": "帽子",
+      "kana": "ぼうし",
+      "romaji": "bōshi",
+      "meaning": "帽子",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "帽子をかぶります。",
+        "kana": "ぼうしをかぶります。",
+        "romaji": "Bōshi o kaburimasu.",
+        "zh": "我戴帽子。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-009",
+      "word": "時計",
+      "kana": "とけい",
+      "romaji": "tokei",
+      "meaning": "時鐘；手錶",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "時計を見ます。",
+        "kana": "とけいをみます。",
+        "romaji": "Tokei o mimasu.",
+        "zh": "我看時間。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-010",
+      "word": "傘",
+      "kana": "かさ",
+      "romaji": "kasa",
+      "meaning": "雨傘",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "傘を持っています。",
+        "kana": "かさをもっています。",
+        "romaji": "Kasa o motte imasu.",
+        "zh": "我帶著傘。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-011",
+      "word": "色",
+      "kana": "いろ",
+      "romaji": "iro",
+      "meaning": "顏色",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "何色が好きですか。",
+        "kana": "なにいろがすきですか。",
+        "romaji": "Naniiro ga suki desu ka.",
+        "zh": "你喜歡什麼顏色？"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-012",
+      "word": "赤",
+      "kana": "あか",
+      "romaji": "aka",
+      "meaning": "紅色",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "赤が好きです。",
+        "kana": "あかがすきです。",
+        "romaji": "Aka ga suki desu.",
+        "zh": "我喜歡紅色。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "n5-shopping-013",
+      "word": "白",
+      "kana": "しろ",
+      "romaji": "shiro",
+      "meaning": "白色",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "shopping",
+      "example": {
+        "ja": "白のシャツを買います。",
+        "kana": "しろのシャツをかいます。",
+        "romaji": "Shiro no shatsu o kaimasu.",
+        "zh": "我買白色襯衫。"
+      },
+      "tags": [
+        "shopping"
+      ]
+    }
+  ]
+}

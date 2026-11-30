@@ -1,0 +1,253 @@
+{
+  "id": "n5-school",
+  "title": "在學校裡",
+  "items": [
+    {
+      "id": "n5-school-001",
+      "word": "学校",
+      "kana": "がっこう",
+      "romaji": "gakkō",
+      "meaning": "學校",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "学校は九時からです。",
+        "kana": "がっこうはくじからです。",
+        "romaji": "Gakkō wa kuji kara desu.",
+        "zh": "學校九點開始上課。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-002",
+      "word": "大学",
+      "kana": "だいがく",
+      "romaji": "daigaku",
+      "meaning": "大學",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "大学で勉強します。",
+        "kana": "だいがくでべんきょうします。",
+        "romaji": "Daigaku de benkyō shimasu.",
+        "zh": "我在大學讀書。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-003",
+      "word": "教室",
+      "kana": "きょうしつ",
+      "romaji": "kyōshitsu",
+      "meaning": "教室",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "教室に入ります。",
+        "kana": "きょうしつにはいります。",
+        "romaji": "Kyōshitsu ni hairimasu.",
+        "zh": "我走進教室。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-004",
+      "word": "図書館",
+      "kana": "としょかん",
+      "romaji": "toshokan",
+      "meaning": "圖書館",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "図書館で本を読みます。",
+        "kana": "としょかんでほんをよみます。",
+        "romaji": "Toshokan de hon o yomimasu.",
+        "zh": "我在圖書館看書。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-005",
+      "word": "授業",
+      "kana": "じゅぎょう",
+      "romaji": "jugyō",
+      "meaning": "課程；上課",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "授業は楽しいです。",
+        "kana": "じゅぎょうはたのしいです。",
+        "romaji": "Jugyō wa tanoshii desu.",
+        "zh": "上課很開心。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-006",
+      "word": "宿題",
+      "kana": "しゅくだい",
+      "romaji": "shukudai",
+      "meaning": "作業",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "宿題をします。",
+        "kana": "しゅくだいをします。",
+        "romaji": "Shukudai o shimasu.",
+        "zh": "我寫作業。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-007",
+      "word": "試験",
+      "kana": "しけん",
+      "romaji": "shiken",
+      "meaning": "考試",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "明日は試験です。",
+        "kana": "あしたはしけんです。",
+        "romaji": "Ashita wa shiken desu.",
+        "zh": "明天有考試。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-008",
+      "word": "鉛筆",
+      "kana": "えんぴつ",
+      "romaji": "enpitsu",
+      "meaning": "鉛筆",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "鉛筆で書きます。",
+        "kana": "えんぴつでかきます。",
+        "romaji": "Enpitsu de kakimasu.",
+        "zh": "我用鉛筆寫字。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-009",
+      "word": "ノート",
+      "kana": "ノート",
+      "romaji": "nōto",
+      "meaning": "筆記本",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "ノートを開きます。",
+        "kana": "ノートをひらきます。",
+        "romaji": "Nōto o hirakimasu.",
+        "zh": "我打開筆記本。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-010",
+      "word": "辞書",
+      "kana": "じしょ",
+      "romaji": "jisho",
+      "meaning": "字典",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "辞書を使います。",
+        "kana": "じしょをつかいます。",
+        "romaji": "Jisho o tsukaimasu.",
+        "zh": "我使用字典。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-011",
+      "word": "日本語",
+      "kana": "にほんご",
+      "romaji": "Nihongo",
+      "meaning": "日語",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "日本語を勉強しています。",
+        "kana": "にほんごをべんきょうしています。",
+        "romaji": "Nihongo o benkyō shite imasu.",
+        "zh": "我正在學日語。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-012",
+      "word": "英語",
+      "kana": "えいご",
+      "romaji": "eigo",
+      "meaning": "英語",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "英語で話します。",
+        "kana": "えいごではなします。",
+        "romaji": "Eigo de hanashimasu.",
+        "zh": "我用英語說話。"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "n5-school-013",
+      "word": "漢字",
+      "kana": "かんじ",
+      "romaji": "kanji",
+      "meaning": "漢字",
+      "partOfSpeech": "noun",
+      "level": "N5",
+      "category": "school",
+      "example": {
+        "ja": "漢字を書きます。",
+        "kana": "かんじをかきます。",
+        "romaji": "Kanji o kakimasu.",
+        "zh": "我寫漢字。"
+      },
+      "tags": [
+        "school"
+      ]
+    }
+  ]
+}

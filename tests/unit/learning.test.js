@@ -202,7 +202,7 @@ test('scheduler follows reproducible 0/1/3/7/14 day intervals', () => {
   assert(isDue(record, now));
   assert(!isDue(schedule({}, true, now), now));
 });
-test('content extension is discovered from manifest without renderer changes', { skip: !manifest.datasets.some(entry => entry.category === 'interview-internship') }, () => {
+test('content extension is discovered from manifest without renderer changes', () => {
   const extended = manifest.datasets.filter(entry => entry.category === 'interview-internship');
   assert.equal(extended.length, 3);
   const words = filterContent(data.vocabulary, { category: 'interview-internship' });
@@ -213,4 +213,31 @@ test('content extension is discovered from manifest without renderer changes', {
   assert(questions.some(q => q.type === 'grammar'));
   assert(questions.some(q => q.type === 'conversation'));
   assert(questions.some(q => q.type === 'ja-zh'));
+});
+
+test('interview extension respects N4/category filters in every applicable quiz mode', () => {
+  const category = 'interview-internship';
+  for (const type of ['ja-zh', 'zh-ja', 'kana-romaji', 'grammar', 'mixed']) {
+    const questions = createQuestions(data, { type, category, level: 'N4', count: 100, rng: seededRandom(17) });
+    assert.equal(questions.length, type === 'mixed' ? 28 : type === 'grammar' ? 5 : 20, type);
+    assert.equal(new Set(questions.map(q => q.key)).size, questions.length, type);
+    for (const question of questions) {
+      assert(question.materialId.startsWith('n4-interview-'), question.key);
+      assert.equal(question.options.filter(option => option === question.answer).length, 1, question.key);
+      assert.equal(new Set(question.options).size, question.options.length, question.key);
+    }
+    assert.equal(createQuestions(data, { type, category, level: 'N5' }).length, 0, type);
+  }
+  assert.equal(createQuestions(data, { type: 'kana', category, level: 'N4' }).length, 0);
+});
+
+test('mixed interview pool includes all eight authored grammar and conversation questions', () => {
+  const category = 'interview-internship';
+  const authored = [...data.grammar, ...data.conversation].filter(item => item.category === category)
+    .flatMap(item => item.questions.map(question => question.id));
+  const actual = createQuestions(data, { type: 'mixed', category, level: 'N4', count: 100, rng: seededRandom(5) })
+    .filter(question => ['grammar', 'conversation'].includes(question.type))
+    .map(question => question.key.split(':')[1]);
+  assert.equal(authored.length, 8);
+  assert.deepEqual(actual.sort(), authored.sort());
 });

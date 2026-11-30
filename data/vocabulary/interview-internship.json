@@ -1,0 +1,355 @@
+{
+  "id": "n4-interview-internship-vocabulary",
+  "title": "日本企業面試與實習交流・單字",
+  "items": [
+    {
+      "id": "n4-interview-word-001",
+      "word": "面接",
+      "kana": "めんせつ",
+      "romaji": "mensetsu",
+      "meaning": "面試",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "面接は来週の月曜日です。",
+        "kana": "めんせつはらいしゅうのげつようびです。",
+        "romaji": "Mensetsu wa raishū no getsuyōbi desu.",
+        "zh": "面試在下週一。"
+      },
+      "tags": ["interview", "schedule"],
+      "notes": "本單元以 N4 學習者銜接職場情境為目標，包含需額外學習的專門詞彙；程度為編輯推估，非官方 JLPT 單字表。"
+    },
+    {
+      "id": "n4-interview-word-002",
+      "word": "履歴書",
+      "kana": "りれきしょ",
+      "romaji": "rirekisho",
+      "meaning": "履歷表",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "履歴書を持ってきました。",
+        "kana": "りれきしょをもってきました。",
+        "romaji": "Rirekisho o motte kimashita.",
+        "zh": "我把履歷表帶來了。"
+      },
+      "tags": ["interview", "documents"]
+    },
+    {
+      "id": "n4-interview-word-003",
+      "word": "応募する",
+      "kana": "おうぼする",
+      "romaji": "ōbo suru",
+      "meaning": "應徵；報名參加招募",
+      "partOfSpeech": "verb",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "夏のインターンシップに応募します。",
+        "kana": "なつのインターンシップにおうぼします。",
+        "romaji": "Natsu no intānshippu ni ōbo shimasu.",
+        "zh": "我要報名暑期實習。"
+      },
+      "tags": ["interview", "action"],
+      "usage": "以「招募或職缺 + に応募する」表示應徵對象。"
+    },
+    {
+      "id": "n4-interview-word-004",
+      "word": "志望動機",
+      "kana": "しぼうどうき",
+      "romaji": "shibō dōki",
+      "meaning": "應徵動機",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "志望動機を簡単に話します。",
+        "kana": "しぼうどうきをかんたんにはなします。",
+        "romaji": "Shibō dōki o kantan ni hanashimasu.",
+        "zh": "我簡單說明應徵動機。"
+      },
+      "tags": ["interview", "purpose"],
+      "notes": "求職情境的專門用語，超出本網站 N5 基礎詞彙範圍；可先理解為「為什麼想應徵」。"
+    },
+    {
+      "id": "n4-interview-word-005",
+      "word": "自己紹介",
+      "kana": "じこしょうかい",
+      "romaji": "jikoshōkai",
+      "meaning": "自我介紹",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "最初に自己紹介をします。",
+        "kana": "さいしょにじこしょうかいをします。",
+        "romaji": "Saisho ni jikoshōkai o shimasu.",
+        "zh": "我先做自我介紹。"
+      },
+      "tags": ["interview", "communication"]
+    },
+    {
+      "id": "n4-interview-word-006",
+      "word": "経験",
+      "kana": "けいけん",
+      "romaji": "keiken",
+      "meaning": "經驗",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "接客の経験があります。",
+        "kana": "せっきゃくのけいけんがあります。",
+        "romaji": "Sekkyaku no keiken ga arimasu.",
+        "zh": "我有接待顧客的經驗。"
+      },
+      "tags": ["interview", "experience"]
+    },
+    {
+      "id": "n4-interview-word-007",
+      "word": "専門",
+      "kana": "せんもん",
+      "romaji": "senmon",
+      "meaning": "專長；主修領域",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "私の専門は情報工学です。",
+        "kana": "わたしのせんもんはじょうほうこうがくです。",
+        "romaji": "Watashi no senmon wa jōhō kōgaku desu.",
+        "zh": "我的主修領域是資訊工程。"
+      },
+      "tags": ["interview", "study"]
+    },
+    {
+      "id": "n4-interview-word-008",
+      "word": "研修",
+      "kana": "けんしゅう",
+      "romaji": "kenshū",
+      "meaning": "研習；職務培訓",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "明日から研修が始まります。",
+        "kana": "あしたからけんしゅうがはじまります。",
+        "romaji": "Ashita kara kenshū ga hajimarimasu.",
+        "zh": "明天開始職務培訓。"
+      },
+      "tags": ["internship", "training"],
+      "usage": "研修著重學習技能的培訓，不等於所有種類的實習。"
+    },
+    {
+      "id": "n4-interview-word-009",
+      "word": "担当",
+      "kana": "たんとう",
+      "romaji": "tantō",
+      "meaning": "負責；承辦的人或職務",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "この資料の担当は私です。",
+        "kana": "このしりょうのたんとうはわたしです。",
+        "romaji": "Kono shiryō no tantō wa watashi desu.",
+        "zh": "這份資料由我負責。"
+      },
+      "tags": ["internship", "responsibility"]
+    },
+    {
+      "id": "n4-interview-word-010",
+      "word": "指導",
+      "kana": "しどう",
+      "romaji": "shidō",
+      "meaning": "指導",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "先輩の指導を受けます。",
+        "kana": "せんぱいのしどうをうけます。",
+        "romaji": "Senpai no shidō o ukemasu.",
+        "zh": "我接受前輩的指導。"
+      },
+      "tags": ["internship", "training"]
+    },
+    {
+      "id": "n4-interview-word-011",
+      "word": "報告する",
+      "kana": "ほうこくする",
+      "romaji": "hōkoku suru",
+      "meaning": "報告工作或事情的狀況",
+      "partOfSpeech": "verb",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "今日の仕事について報告します。",
+        "kana": "きょうのしごとについてほうこくします。",
+        "romaji": "Kyō no shigoto ni tsuite hōkoku shimasu.",
+        "zh": "我報告今天的工作狀況。"
+      },
+      "tags": ["internship", "communication"]
+    },
+    {
+      "id": "n4-interview-word-012",
+      "word": "相談する",
+      "kana": "そうだんする",
+      "romaji": "sōdan suru",
+      "meaning": "商量；向人諮詢",
+      "partOfSpeech": "verb",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "わからないことは担当の方に相談します。",
+        "kana": "わからないことはたんとうのかたにそうだんします。",
+        "romaji": "Wakaranai koto wa tantō no kata ni sōdan shimasu.",
+        "zh": "不懂的事情，我會向負責人諮詢。"
+      },
+      "tags": ["internship", "communication"],
+      "notes": "例句的「方（かた）」是對人的禮貌稱呼，不讀作表示方向的ほう。"
+    },
+    {
+      "id": "n4-interview-word-013",
+      "word": "確認する",
+      "kana": "かくにんする",
+      "romaji": "kakunin suru",
+      "meaning": "確認；核對",
+      "partOfSpeech": "verb",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "提出する前に、内容を確認します。",
+        "kana": "ていしゅつするまえに、ないようをかくにんします。",
+        "romaji": "Teishutsu suru mae ni, naiyō o kakunin shimasu.",
+        "zh": "提交之前，我會核對內容。"
+      },
+      "tags": ["internship", "action"]
+    },
+    {
+      "id": "n4-interview-word-014",
+      "word": "締め切り",
+      "kana": "しめきり",
+      "romaji": "shimekiri",
+      "meaning": "截止時間；期限",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "締め切りは金曜日の午後五時です。",
+        "kana": "しめきりはきんようびのごごごじです。",
+        "romaji": "Shimekiri wa kin'yōbi no gogo goji desu.",
+        "zh": "截止時間是星期五下午五點。"
+      },
+      "tags": ["internship", "schedule"],
+      "notes": "也常寫成「締切」或「締切り」；本教材統一使用「締め切り」。"
+    },
+    {
+      "id": "n4-interview-word-015",
+      "word": "資料",
+      "kana": "しりょう",
+      "romaji": "shiryō",
+      "meaning": "參考資料；工作用資料",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "会議の資料を作ります。",
+        "kana": "かいぎのしりょうをつくります。",
+        "romaji": "Kaigi no shiryō o tsukurimasu.",
+        "zh": "我製作會議資料。"
+      },
+      "tags": ["internship", "documents"]
+    },
+    {
+      "id": "n4-interview-word-016",
+      "word": "提出する",
+      "kana": "ていしゅつする",
+      "romaji": "teishutsu suru",
+      "meaning": "提交；繳交",
+      "partOfSpeech": "verb",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "履歴書はメールで提出します。",
+        "kana": "りれきしょはメールでていしゅつします。",
+        "romaji": "Rirekisho wa mēru de teishutsu shimasu.",
+        "zh": "履歷表以電子郵件提交。"
+      },
+      "tags": ["interview", "documents"]
+    },
+    {
+      "id": "n4-interview-word-017",
+      "word": "目標",
+      "kana": "もくひょう",
+      "romaji": "mokuhyō",
+      "meaning": "目標",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "今月の目標を決めます。",
+        "kana": "こんげつのもくひょうをきめます。",
+        "romaji": "Kongetsu no mokuhyō o kimemasu.",
+        "zh": "我要訂出這個月的目標。"
+      },
+      "tags": ["internship", "purpose"]
+    },
+    {
+      "id": "n4-interview-word-018",
+      "word": "協力する",
+      "kana": "きょうりょくする",
+      "romaji": "kyōryoku suru",
+      "meaning": "合作；共同出力",
+      "partOfSpeech": "verb",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "チームの人と協力します。",
+        "kana": "チームのひとときょうりょくします。",
+        "romaji": "Chīmu no hito to kyōryoku shimasu.",
+        "zh": "我會和團隊成員合作。"
+      },
+      "tags": ["internship", "teamwork"]
+    },
+    {
+      "id": "n4-interview-word-019",
+      "word": "御社",
+      "kana": "おんしゃ",
+      "romaji": "onsha",
+      "meaning": "貴公司（口語中的敬稱）",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "御社の仕事について質問があります。",
+        "kana": "おんしゃのしごとについてしつもんがあります。",
+        "romaji": "Onsha no shigoto ni tsuite shitsumon ga arimasu.",
+        "zh": "我有關於貴公司工作的問題。"
+      },
+      "tags": ["interview", "honorific"],
+      "register": "面試等正式口語中的敬稱。",
+      "notes": "超出 N5 的職場敬稱，用來稱呼對方的公司；不要用來稱自己的公司，也不用再加「様」。履歷或正式書面通常用「貴社（きしゃ）」。"
+    },
+    {
+      "id": "n4-interview-word-020",
+      "word": "インターンシップ",
+      "kana": "インターンシップ",
+      "romaji": "intānshippu",
+      "meaning": "企業實習；職場體驗活動",
+      "partOfSpeech": "noun",
+      "level": "N4",
+      "category": "interview-internship",
+      "example": {
+        "ja": "インターンシップで日本の会社の仕事を学びます。",
+        "kana": "インターンシップでにほんのかいしゃのしごとをまなびます。",
+        "romaji": "Intānshippu de Nihon no kaisha no shigoto o manabimasu.",
+        "zh": "我透過企業實習學習日本公司的工作。"
+      },
+      "tags": ["internship", "experience"],
+      "notes": "外來語的「ター」有長音，羅馬拼音寫為 tā；「シップ」含促音，寫為 shippu。活動內容依企業而異，本例不代表特定公司的招募條件。"
+    }
+  ]
+}

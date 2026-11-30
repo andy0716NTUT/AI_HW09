@@ -135,6 +135,33 @@
       "category": "daily-conversation",
       "path": "data/conversation/n5-daily-conversation.json",
       "order": 14
+    },
+    {
+      "id": "n4-interview-internship-vocabulary",
+      "type": "vocabulary",
+      "title": "日本企業面試與實習交流・單字",
+      "level": "N4",
+      "category": "interview-internship",
+      "path": "data/vocabulary/interview-internship.json",
+      "order": 15
+    },
+    {
+      "id": "n4-interview-internship-grammar",
+      "type": "grammar",
+      "title": "日本企業面試與實習交流・句型",
+      "level": "N4",
+      "category": "interview-internship",
+      "path": "data/grammar/interview-internship.json",
+      "order": 16
+    },
+    {
+      "id": "n4-interview-internship-conversation",
+      "type": "conversation",
+      "title": "日本企業面試與實習交流・會話",
+      "level": "N4",
+      "category": "interview-internship",
+      "path": "data/conversation/interview-internship.json",
+      "order": 17
     }
   ]
 }

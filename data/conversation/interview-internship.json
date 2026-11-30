@@ -1,0 +1,255 @@
+{
+  "id": "n4-interview-internship-conversation",
+  "title": "日本企業面試與實習交流・會話",
+  "items": [
+    {
+      "id": "n4-interview-conversation-interview",
+      "title": "面試：介紹經驗與應徵目的",
+      "titleJa": "面接で経験を話す",
+      "level": "N4",
+      "category": "interview-internship",
+      "situation": "一位台灣大學生參加日本企業的實習面試，簡單介紹自己的主修、經驗及應徵目的。人物均為虛構。",
+      "roles": [
+        { "id": "a", "name": "面試官" },
+        { "id": "b", "name": "林（應徵實習的學生）" }
+      ],
+      "goals": ["以禮貌語氣介紹學校與主修", "說明程式設計的具體經驗", "用目的句說明應徵原因", "感謝面試機會並結束會談"],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "まず、自己紹介をお願いします。",
+          "kana": "まず、じこしょうかいをおねがいします。",
+          "romaji": "Mazu, jikoshōkai o onegaishimasu.",
+          "zh": "首先，請做自我介紹。"
+        },
+        {
+          "speaker": "b",
+          "ja": "台湾の大学生で、林と申します。専門は情報工学です。",
+          "kana": "たいわんのだいがくせいで、りんともうします。せんもんはじょうほうこうがくです。",
+          "romaji": "Taiwan no daigakusei de, Rin to mōshimasu. Senmon wa jōhō kōgaku desu.",
+          "zh": "我是台灣的大學生，姓林，主修資訊工程。"
+        },
+        {
+          "speaker": "a",
+          "ja": "資料作成やプログラミングの経験はありますか。",
+          "kana": "しりょうさくせいやプログラミングのけいけんはありますか。",
+          "romaji": "Shiryō sakusei ya puroguramingu no keiken wa arimasu ka.",
+          "zh": "你有製作資料或程式設計的經驗嗎？"
+        },
+        {
+          "speaker": "b",
+          "ja": "はい。大学で、Pythonでデータを整理するプログラムを作ったことがあります。",
+          "kana": "はい。だいがくで、パイソンでデータをせいりするプログラムをつくったことがあります。",
+          "romaji": "Hai. Daigaku de, Paison de dēta o seiri suru puroguramu o tsukutta koto ga arimasu.",
+          "zh": "有。我曾在大學用 Python 製作整理資料的程式。"
+        },
+        {
+          "speaker": "a",
+          "ja": "今回の志望動機を教えてください。",
+          "kana": "こんかいのしぼうどうきをおしえてください。",
+          "romaji": "Konkai no shibō dōki o oshiete kudasai.",
+          "zh": "請告訴我這次的應徵動機。"
+        },
+        {
+          "speaker": "b",
+          "ja": "御社の仕事を学ぶために、インターンシップに応募しました。",
+          "kana": "おんしゃのしごとをまなぶために、インターンシップにおうぼしました。",
+          "romaji": "Onsha no shigoto o manabu tame ni, intānshippu ni ōbo shimashita.",
+          "zh": "為了學習貴公司的工作，我申請了企業實習。"
+        },
+        {
+          "speaker": "a",
+          "ja": "わかりました。今日はこれで面接を終わります。",
+          "kana": "わかりました。きょうはこれでめんせつをおわります。",
+          "romaji": "Wakarimashita. Kyō wa kore de mensetsu o owarimasu.",
+          "zh": "我了解了。今天的面試到這裡結束。"
+        },
+        {
+          "speaker": "b",
+          "ja": "本日はお時間をいただき、ありがとうございました。よろしくお願いいたします。",
+          "kana": "ほんじつはおじかんをいただき、ありがとうございました。よろしくおねがいいたします。",
+          "romaji": "Honjitsu wa ojikan o itadaki, arigatō gozaimashita. Yoroshiku onegai itashimasu.",
+          "zh": "感謝您今天撥空面試。還請多多關照。"
+        }
+      ],
+      "vocabularyIds": ["n4-interview-word-003", "n4-interview-word-004", "n4-interview-word-005", "n4-interview-word-006", "n4-interview-word-007", "n4-interview-word-015", "n4-interview-word-019", "n4-interview-word-020"],
+      "grammarIds": ["n4-interview-grammar-001", "n4-interview-grammar-003"],
+      "notes": [
+        "「林と申します」的申す（もうす）是言う的謙讓語Ⅱ（鄭重語），在此向面試官鄭重介紹自己，超出 N5 基礎敬體；日常交流可先用「林です」。",
+        "御社（おんしゃ）是對方公司的正式口語敬稱；書面通常用貴社。應徵者不可用御社稱自己的公司。",
+        "「お時間をいただき」以いただく禮貌表達獲得對方的時間；「お願いいたします」中的いたす是する的謙讓語Ⅱ（鄭重語），是較正式的收尾。這些都超出 N5 基礎敬體，不必套用在每個句子。",
+        "Python讀作パイソン；這裡的具體技術經驗是以Python整理資料，不是只說自己擅長電腦。主修資訊工程與程式經驗皆為虛構角色設定，實際面試須依自己的經驗說明。",
+        "本單元整體標示 N4 是編輯推估，含需另外學習的職場語彙及敬語。此處示範簡短的學習動機，不是所有企業通用的應徵答案。"
+      ],
+      "questions": [
+        {
+          "id": "n4-interview-conversation-interview-q1",
+          "prompt": "面試對話中，林曾用 Python 製作哪一種程式？",
+          "options": ["整理資料的程式", "販售機票的程式", "診斷疾病的程式", "控制電梯的程式"],
+          "answer": "整理資料的程式",
+          "explanation": "林說「Pythonでデータを整理するプログラムを作ったことがあります」，表示曾製作整理資料的程式。"
+        }
+      ]
+    },
+    {
+      "id": "n4-interview-conversation-first-day",
+      "title": "實習第一天：確認任務與期限",
+      "titleJa": "最初の仕事と締め切り",
+      "level": "N4",
+      "category": "interview-internship",
+      "situation": "林開始企業實習，向指導人員確認第一項任務與截止時間。資料內容與時程均為練習用的虛構情境。",
+      "roles": [
+        { "id": "a", "name": "林（實習生）" },
+        { "id": "b", "name": "指導人員" }
+      ],
+      "goals": ["確認自己的負責範圍", "禮貌詢問截止時間", "說明預計提交的時間"],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "今日の担当は何ですか。",
+          "kana": "きょうのたんとうはなんですか。",
+          "romaji": "Kyō no tantō wa nan desu ka.",
+          "zh": "我今天負責什麼呢？"
+        },
+        {
+          "speaker": "b",
+          "ja": "まず、この資料を確認してみてください。",
+          "kana": "まず、このしりょうをかくにんしてみてください。",
+          "romaji": "Mazu, kono shiryō o kakunin shite mite kudasai.",
+          "zh": "請先試著核對這份資料。"
+        },
+        {
+          "speaker": "a",
+          "ja": "はい。締め切りを教えていただけませんか。",
+          "kana": "はい。しめきりをおしえていただけませんか。",
+          "romaji": "Hai. Shimekiri o oshiete itadakemasen ka.",
+          "zh": "好的。能否請您告訴我截止時間？"
+        },
+        {
+          "speaker": "b",
+          "ja": "今日の午後三時です。確認した資料をメールで提出してください。",
+          "kana": "きょうのごごさんじです。かくにんしたしりょうをメールでていしゅつしてください。",
+          "romaji": "Kyō no gogo sanji desu. Kakunin shita shiryō o mēru de teishutsu shite kudasai.",
+          "zh": "今天下午三點。請以電子郵件提交核對過的資料。"
+        },
+        {
+          "speaker": "a",
+          "ja": "わかりました。午後二時半までに提出するつもりです。",
+          "kana": "わかりました。ごごにじはんまでにていしゅつするつもりです。",
+          "romaji": "Wakarimashita. Gogo nijihan made ni teishutsu suru tsumori desu.",
+          "zh": "我明白了。我打算在下午兩點半前提交。"
+        },
+        {
+          "speaker": "b",
+          "ja": "わからないことは、私に相談してください。",
+          "kana": "わからないことは、わたしにそうだんしてください。",
+          "romaji": "Wakaranai koto wa, watashi ni sōdan shite kudasai.",
+          "zh": "不懂的事情，請找我商量。"
+        }
+      ],
+      "vocabularyIds": ["n4-interview-word-009", "n4-interview-word-012", "n4-interview-word-013", "n4-interview-word-014", "n4-interview-word-015", "n4-interview-word-016"],
+      "grammarIds": ["n4-interview-grammar-002", "n4-interview-grammar-004", "n4-interview-grammar-005"],
+      "notes": [
+        "〜ていただけませんか是超出 N5 的謙讓請託表達；這裡請指導人員告訴自己期限，動作的執行者是對方。",
+        "〜までに表示最晚完成的時間；午後三時是指導人員給的期限，午後二時半是林自己的計畫，兩者不同。",
+        "わかりました屬一般敬體。本情境以清楚確認工作為重點，不要求把每句話都改為複雜敬語。"
+      ],
+      "questions": [
+        {
+          "id": "n4-interview-conversation-first-day-q1",
+          "prompt": "實習第一天對話中，指導人員指定的資料提交期限是幾點？",
+          "options": ["今天下午三點", "今天下午兩點半", "明天上午九點", "星期五下午五點"],
+          "answer": "今天下午三點",
+          "explanation": "指導人員回答「今日の午後三時です」；下午兩點半是林自己打算提早提交的時間。"
+        }
+      ]
+    },
+    {
+      "id": "n4-interview-conversation-progress",
+      "title": "實習交流：報告進度並請求指導",
+      "titleJa": "研修の目標と相談",
+      "level": "N4",
+      "category": "interview-internship",
+      "situation": "培訓期間，林向指導人員說明自己的學習目標與今天的工作進度，並請對方核對資料。",
+      "roles": [
+        { "id": "a", "name": "指導人員" },
+        { "id": "b", "name": "林（實習生）" }
+      ],
+      "goals": ["說明日語學習方式與工作目標", "簡短報告完成的工作", "提出具體的指導請求", "感謝指導並結束交流"],
+      "lines": [
+        {
+          "speaker": "a",
+          "ja": "今回の研修の目標は何ですか。",
+          "kana": "こんかいのけんしゅうのもくひょうはなんですか。",
+          "romaji": "Konkai no kenshū no mokuhyō wa nan desu ka.",
+          "zh": "你這次培訓的目標是什麼？"
+        },
+        {
+          "speaker": "b",
+          "ja": "日本語で仕事の報告をすることです。そのために、毎日日本語を勉強しています。",
+          "kana": "にほんごでしごとのほうこくをすることです。そのために、まいにちにほんごをべんきょうしています。",
+          "romaji": "Nihongo de shigoto no hōkoku o suru koto desu. Sono tame ni, mainichi Nihongo o benkyō shite imasu.",
+          "zh": "我的目標是用日語報告工作。為此，我每天都在學日語。"
+        },
+        {
+          "speaker": "a",
+          "ja": "では、今日の仕事について報告してください。",
+          "kana": "では、きょうのしごとについてほうこくしてください。",
+          "romaji": "Dewa, kyō no shigoto ni tsuite hōkoku shite kudasai.",
+          "zh": "那麼，請報告今天的工作狀況。"
+        },
+        {
+          "speaker": "b",
+          "ja": "会議の資料を作りました。内容を確認していただけませんか。",
+          "kana": "かいぎのしりょうをつくりました。ないようをかくにんしていただけませんか。",
+          "romaji": "Kaigi no shiryō o tsukurimashita. Naiyō o kakunin shite itadakemasen ka.",
+          "zh": "我製作了會議資料。能否請您核對內容？"
+        },
+        {
+          "speaker": "a",
+          "ja": "はい。一緒に見ましょう。まず、最初のページを説明してみてください。",
+          "kana": "はい。いっしょにみましょう。まず、さいしょのページをせつめいしてみてください。",
+          "romaji": "Hai. Issho ni mimashō. Mazu, saisho no pēji o setsumei shite mite kudasai.",
+          "zh": "好的，我們一起看吧。請先試著說明第一頁。"
+        },
+        {
+          "speaker": "b",
+          "ja": "はい。最初のページは今月の目標です。書き方についても相談したいです。",
+          "kana": "はい。さいしょのページはこんげつのもくひょうです。かきかたについてもそうだんしたいです。",
+          "romaji": "Hai. Saisho no pēji wa kongetsu no mokuhyō desu. Kakikata ni tsuite mo sōdan shitai desu.",
+          "zh": "好的。第一頁是這個月的目標。我也想請教撰寫方式。"
+        },
+        {
+          "speaker": "a",
+          "ja": "今日はここまでにしましょう。これからもチームの人と協力してください。",
+          "kana": "きょうはここまでにしましょう。これからもチームのひとときょうりょくしてください。",
+          "romaji": "Kyō wa koko made ni shimashō. Kore kara mo chīmu no hito to kyōryoku shite kudasai.",
+          "zh": "今天先到這裡吧。之後也請繼續和團隊成員合作。"
+        },
+        {
+          "speaker": "b",
+          "ja": "ご指導ありがとうございます。明日もよろしくお願いします。",
+          "kana": "ごしどうありがとうございます。あしたもよろしくおねがいします。",
+          "romaji": "Goshidō arigatō gozaimasu. Ashita mo yoroshiku onegaishimasu.",
+          "zh": "謝謝您的指導。明天也請多多指教。"
+        }
+      ],
+      "vocabularyIds": ["n4-interview-word-008", "n4-interview-word-011", "n4-interview-word-012", "n4-interview-word-013", "n4-interview-word-015", "n4-interview-word-017", "n4-interview-word-018"],
+      "grammarIds": ["n4-interview-grammar-004", "n4-interview-grammar-005", "n5-grammar-018"],
+      "notes": [
+        "「説明してみてください」結合〜てみる（嘗試）與〜てください（請求），表示請實習生試著說明；指導人員之後用「今日はここまでにしましょう」結束本次交流。",
+        "「報告をすることです」把行動當作目標說明；此處的こと不是〜たことがあります的經驗用法。",
+        "「確認していただけませんか」是請對方協助的敬語延伸，超出 N5 基礎敬體。收尾的「ご指導」加ご表示對指導的敬意；本段其餘句子以です／ます為主。請求指導可具體指出要核對的資料或問題。"
+      ],
+      "questions": [
+        {
+          "id": "n4-interview-conversation-progress-q1",
+          "prompt": "實習交流對話中，林請指導人員核對什麼？",
+          "options": ["會議資料的內容", "回台灣的機票", "餐廳的帳單", "自己的護照號碼"],
+          "answer": "會議資料的內容",
+          "explanation": "林說做了會議資料，接著用「内容を確認していただけませんか」請對方核對資料內容。"
+        }
+      ]
+    }
+  ]
+}
